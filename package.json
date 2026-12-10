@@ -1,0 +1,26 @@
+{
+  "name": "fineart",
+  "version": "1.0.0",
+  "description": "Site e catálogo da Casa Carnieri Fine Art · Alê Carnieri",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "build:local": "node src/build.mjs --local",
+    "catalogo": "node catalogo-fonte/gerar_catalogo.mjs",
+    "catalogo:alta": "node catalogo-fonte/gerar_catalogo.mjs --alta",
+    "validar": "html-validate \"dist/**/*.html\"",
+    "checar": "npm run build && npm run validar",
+    "servir": "python3 -m http.server 4173 -d dist"
+  },
+  "author": "Alê Carnieri",
+  "type": "module",
+  "devDependencies": {
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/newsreader": "^5.3.1",
+    "html-validate": "^11.28.0",
+    "puppeteer-core": "^26.1.0"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}

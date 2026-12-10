@@ -1,0 +1,84 @@
+/* Catálogo Casa Carnieri · A4 vertical. Fonte editável: altere textos em 02_CONTEUDO e dados em 03_SITE/data. */
+@font-face { font-family: "Newsreader"; font-weight: 300; src: url("../node_modules/@fontsource/newsreader/files/newsreader-latin-300-normal.woff2") format("woff2"); }
+@font-face { font-family: "Newsreader"; font-weight: 400; src: url("../node_modules/@fontsource/newsreader/files/newsreader-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Newsreader"; font-weight: 400; font-style: italic; src: url("../node_modules/@fontsource/newsreader/files/newsreader-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 400; src: url("../node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 500; src: url("../node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2") format("woff2"); }
+
+@page { size: 210mm 297mm; margin: 0; }
+:root { --papel: #f5f2eb; --papel-2: #ece8df; --tinta: #1e1d1a; --tinta-2: #3b3a36; --mineral: #5f5d57; --linha: #d3cec2; --serif: "Newsreader", Georgia, serif; --sans: "Inter", Helvetica, sans-serif; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #888; }
+body { font: 400 8.6pt/1.55 var(--sans); color: var(--tinta); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+a { color: inherit; text-decoration: none; border-bottom: .2mm solid var(--linha); }
+.pg { width: 210mm; height: 297mm; position: relative; overflow: hidden; background: var(--papel); page-break-after: always; break-after: page; margin: 0 auto 6mm; }
+@media print { html, body { background: none; } .pg { margin: 0; } }
+.pg--parede { background: var(--papel-2); }
+.pg--escura { background: #1f1e1b; color: #ece8df; }
+.m { position: absolute; inset: 20mm 18mm 22mm 18mm; }
+.rodape { position: absolute; left: 18mm; right: 18mm; bottom: 10mm; display: flex; justify-content: space-between; font: 400 6.6pt/1 var(--sans); letter-spacing: .08em; color: var(--mineral); }
+.pg--escura .rodape { color: #a9a59c; }
+
+h1, h2, h3, .serif { font-family: var(--serif); font-weight: 300; margin: 0; letter-spacing: -.01em; line-height: 1.08; }
+.rot { font: 500 6.4pt/1.3 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--mineral); margin: 0 0 4mm; }
+.lead { font: 300 13pt/1.42 var(--serif); margin: 0 0 4mm; }
+.corpo p { margin: 0 0 2.6mm; }
+.historia p { font: 400 10.2pt/1.5 var(--serif); margin: 0 0 2.2mm; }
+.assina { font: italic 400 9.5pt/1 var(--serif); color: var(--mineral); margin-top: 4mm; }
+
+/* capa */
+.capa__img { position: absolute; top: 0; left: 0; width: 210mm; }
+.capa__img img { width: 210mm; display: block; }
+.capa__txt { position: absolute; left: 18mm; right: 18mm; bottom: 24mm; }
+.capa__txt h1 { font-size: 40pt; }
+.capa__txt p { margin: 3mm 0 0; }
+.capa__rodape { position: absolute; left: 18mm; right: 18mm; bottom: 12mm; display: flex; justify-content: space-between; font: 500 6.6pt/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--mineral); }
+
+.frase { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; }
+.frase p { font: 300 30pt/1.15 var(--serif); max-width: 120mm; margin: 0; }
+
+/* obras */
+.obra-img { position: absolute; display: block; }
+.obra-img img { width: 100%; height: 100%; display: block; }
+.leg { font: 400 7.4pt/1.45 var(--sans); color: var(--mineral); }
+.leg strong { display: block; font: 400 10pt/1.3 var(--serif); color: var(--tinta); }
+.ttl { font-size: 26pt; margin-bottom: 2.5mm; }
+.id { font: 400 8pt/1.4 var(--sans); color: var(--mineral); margin: 0 0 5mm; }
+.selo { display: inline-block; font: 500 6pt/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; border: .2mm solid var(--linha); padding: 1.6mm 2mm; margin: 0 1.5mm 3mm 0; color: var(--tinta-2); }
+.ficha { font-size: 7.4pt; line-height: 1.45; }
+.ficha .ed + .ed { margin-top: 3mm; padding-top: 3mm; border-top: .2mm solid var(--linha); }
+.ficha .ed b { font: 400 9pt/1.3 var(--serif); display: block; margin-bottom: .8mm; }
+.ficha dl { display: grid; grid-template-columns: 19mm 1fr; gap: .6mm 3mm; margin: 0; }
+.ficha dt { color: var(--mineral); }
+.ficha dd { margin: 0; }
+.cta { margin-top: 5mm; font: 500 6.6pt/1.4 var(--sans); letter-spacing: .14em; text-transform: uppercase; }
+.cta a { border-bottom: .25mm solid var(--tinta); }
+.dois { display: grid; grid-template-columns: 1fr 1fr; gap: 9mm; }
+.trecho p { font: italic 400 9.6pt/1.5 var(--serif); color: var(--tinta-2); margin: 0 0 1.5mm; }
+
+/* núcleo */
+.nuc { position: absolute; left: 18mm; right: 18mm; top: 92mm; }
+.nuc .num { font: 300 64pt/1 var(--serif); color: var(--mineral); margin-bottom: 8mm; }
+.nuc h2 { font-size: 34pt; margin-bottom: 8mm; max-width: 140mm; }
+.nuc .lead { max-width: 120mm; }
+.nuc ol { list-style: none; padding: 0; margin: 12mm 0 0; font: 400 8pt/1.9 var(--sans); color: var(--tinta-2); columns: 2; }
+
+/* sumário */
+.sum { list-style: none; padding: 0; margin: 0; }
+.sum > li { padding: 4mm 0; border-top: .2mm solid var(--linha); display: grid; grid-template-columns: 14mm 1fr; }
+.sum .n { font: 300 14pt/1 var(--serif); color: var(--mineral); }
+.sum h3 { font-size: 15pt; margin-bottom: 2mm; }
+.sum ul { list-style: none; padding: 0; margin: 0; font-size: 7.8pt; line-height: 1.75; }
+.sum ul li { display: flex; justify-content: space-between; border-bottom: .15mm dotted var(--linha); }
+
+.colunas { columns: 2; column-gap: 9mm; }
+.colunas h2 { break-after: avoid; }
+.txt h2 { font-size: 15pt; margin: 6mm 0 2.5mm; }
+.txt h2:first-child { margin-top: 0; }
+.txt ul, .txt ol { padding-left: 4mm; margin: 0 0 2.6mm; }
+.txt li { margin-bottom: 1.4mm; }
+.txt strong { font-weight: 500; }
+.txt p { margin: 0 0 2.4mm; }
+.grande-t { font-size: 30pt; margin-bottom: 8mm; max-width: 150mm; }
+.contato dt { font: 500 6.4pt/1.3 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--mineral); margin-top: 7mm; }
+.contato dd { margin: 1.5mm 0 0; font: 300 17pt/1.2 var(--serif); }

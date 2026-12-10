@@ -1,0 +1,31 @@
+{
+  "nome": "Alê Carnieri",
+  "nomeCompleto": "Alexandre Rafael Carnieri",
+  "casa": "Casa Carnieri",
+  "titulo": "Alê Carnieri · Fotografia Fine Art",
+  "assinatura": "Fotografo o que merece permanecer.",
+  "siteUrl": "https://alecarnieri-fineart.netlify.app",
+  "mostrarPrecos": false,
+  "mostrarCatalogo": true,
+  "catalogoPdf": "/catalogo/CATALOGO_CASA_CARNIERI_FINE_ART_DIGITAL.pdf",
+  "nucleos": [
+    {
+      "id": "desenho-do-vento",
+      "nome": "O Desenho do Vento",
+      "numero": "I",
+      "texto": "Vistas do alto, as dunas e o litoral do Ceará e do Maranhão perdem o horizonte e viram superfície: pele, geometria, rosto. São paisagens que o vento desenha e apaga todos os dias. A fotografia é o único lugar onde esses desenhos ficam."
+    },
+    {
+      "id": "quem-conhece-o-caminho",
+      "nome": "Quem Conhece o Caminho",
+      "numero": "II",
+      "texto": "Meninos que se atiram no rio, uma abelha no manjericão, passantes refletidos no vidro de uma torre, um barco empurrado para o mar antes do dia. Gente (e bicho) que sabe exatamente para onde vai. O fotógrafo chega de fora e presta atenção; eles já estavam ali muito antes da fotografia."
+    },
+    {
+      "id": "o-que-permanece",
+      "nome": "O Que Permanece",
+      "numero": "III",
+      "texto": "A pedra que viu o tropeiro passar, a ave sobre uma duna sem dono, a baía que se abre depois da tempestade. Paisagens que não precisam sair do lugar para atravessar o tempo."
+    }
+  ]
+}

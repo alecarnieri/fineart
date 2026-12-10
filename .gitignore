@@ -1,0 +1,21 @@
+# dependências e saídas geradas
+node_modules/
+dist/
+dist-local/
+.netlify/
+
+# catálogo em alta: gerado a partir de pasta externa, não versionado
+catalogo-fonte/saida-alta/
+catalogo-fonte/catalogo_alta.html
+
+# sistema, editores e segredos
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+.claude/
+.vscode/
+.idea/
+*.tmp
+*.bak

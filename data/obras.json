@@ -1,0 +1,475 @@
+[
+  {
+    "slug": "o-dono-do-silencio",
+    "titulo": "O Dono do Silêncio",
+    "ordem": 1,
+    "nucleo": "o-que-permanece",
+    "papel": "abertura",
+    "local": "Rancharia, Lençóis Maranhenses, Maranhão",
+    "pais": "Brasil",
+    "ano": null,
+    "escala": "grande",
+    "foco": "50% 50%",
+    "curatorial": "Uma duna sem relevo, um céu sem nuvem e, na linha exata entre os dois, uma ave. A fotografia reduz a paisagem ao mínimo de que ela precisa para existir, e esse mínimo basta. Em grande formato, o ponto escuro deixa de ser detalhe e passa a organizar todo o espaço ao redor.",
+    "historia": [
+      "Rancharia não é um lugar onde se chega por acaso.",
+      "Há areia, distância, vento e um horizonte que parece ter desistido de qualquer compromisso com a escala humana. É uma parte quase inacessível dos Lençóis Maranhenses, dessas em que o mundo vai ficando para trás até sobrar muito pouco.",
+      "E então, no alto da duna, havia ele.",
+      "Pequeno demais para aquela imensidão. Ou talvez fosse a imensidão que estivesse finalmente na proporção certa.",
+      "Nenhuma árvore, nenhuma casa, nenhuma estrada. Só areia, céu e uma ave parada na linha exata entre os dois, como se vigiasse um território que nunca precisou de dono.",
+      "Nós temos uma estranha necessidade de preencher os vazios.",
+      "A natureza, não.",
+      "Ali, o silêncio já estava completo."
+    ],
+    "alt": "Duna de areia clara e lisa ocupando a metade inferior da imagem, sob céu azul-acinzentado; no alto da crista, à direita do centro, uma pequena ave escura.",
+    "exposicoes": [],
+    "serie": null,
+    "edicoes": [
+      {
+        "nome": "Grande formato",
+        "formato": "100 × 150 cm",
+        "papel": "Hahnemühle Photo Rag 308 g/m²",
+        "processo": "Impressão Fine Art pigmentada",
+        "impressora": "Canon imagePROGRAF PRO-4600",
+        "montagem": "Impressão montada diretamente na moldura, sem passe-partout",
+        "acabamento": "Moldura preta com vidro antirreflexo"
+      },
+      {
+        "nome": "A2",
+        "formato": "A2 · 42 × 59,4 cm",
+        "papel": "Hahnemühle Museum Etching 350 g/m²",
+        "processo": "Impressão Fine Art pigmentada",
+        "impressora": "Canon imagePROGRAF PRO-1100",
+        "montagem": "Passe-partout e foamboard acid-free",
+        "acabamento": "Moldura preta com vidro antirreflexo"
+      }
+    ]
+  },
+  {
+    "slug": "pele-da-terra",
+    "titulo": "Pele da Terra",
+    "ordem": 2,
+    "nucleo": "desenho-do-vento",
+    "papel": "protagonista",
+    "local": "Santo Amaro do Maranhão, Maranhão",
+    "pais": "Brasil",
+    "ano": "2025",
+    "escala": "grande",
+    "foco": "50% 45%",
+    "curatorial": "Vista de cima, sem horizonte e sem escala reconhecível, a duna se comporta como matéria viva. É a imagem mais abstrata do acervo e a que mais ganha com o tamanho: a 100 × 150 cm, a superfície da areia passa a ser lida quase como relevo.",
+    "historia": [
+      "Vista do alto, a duna deixa de ser paisagem.",
+      "Vira pele.",
+      "A água desenha caminhos, a areia guarda cicatrizes, o vento modela superfícies que parecem vivas. Tudo pulsa sem se mover.",
+      "Não há linha reta.",
+      "Só curvas, marcas, relevos e uma espécie de anatomia criada pela própria paisagem.",
+      "Talvez por isso essa imagem seja tão estranha de olhar.",
+      "A gente reconhece a Terra.",
+      "Mas, por alguns segundos, ela parece outra coisa."
+    ],
+    "alt": "Vista aérea vertical de dunas atravessadas por canais de água: superfície de areia em tons de bege, azul e cinza, com sulcos e bordas irregulares que lembram pele.",
+    "exposicoes": [],
+    "serie": null,
+    "edicoes": [
+      {
+        "nome": "Formato único",
+        "formato": "100 × 150 cm",
+        "papel": "Hahnemühle Photo Rag 308 g/m²",
+        "processo": "Impressão Fine Art pigmentada",
+        "impressora": null,
+        "montagem": "Impressão aplicada sobre foamboard acid-free, com reforço estrutural posterior em dupla camada, sem passe-partout",
+        "acabamento": "Moldura preta com vidro alemão antirreflexo"
+      }
+    ]
+  },
+  {
+    "slug": "o-olho-da-duna",
+    "titulo": "O Olho da Duna",
+    "ordem": 3,
+    "nucleo": "desenho-do-vento",
+    "papel": "protagonista",
+    "local": "Lençóis Maranhenses, Maranhão",
+    "pais": "Brasil",
+    "ano": "2025",
+    "escala": "a2",
+    "foco": "45% 50%",
+    "curatorial": "A curva da duna, a lagoa recolhida no centro e uma única borda acesa pela luz. O enquadramento é tão econômico que a imagem parece desenhada. Não foi. Existe em três formatos, do íntimo ao arquitetônico.",
+    "historia": [
+      "Vista do alto, a paisagem deixa de ser apenas paisagem.",
+      "A duna faz uma curva. A água se recolhe no centro. A luz toca a borda. E, de repente, aquilo que o vento desenhou durante anos parece nos devolver o olhar.",
+      "Há lugares que impressionam pelo tamanho.",
+      "Este impressiona pela precisão.",
+      "Como se a natureza, por um instante, tivesse decidido fazer geometria.",
+      "E acertado sem régua."
+    ],
+    "alt": "Vista aérea de uma duna branca com uma lagoa escura em forma de olho, contornada por uma borda iluminada; no canto superior direito, areia com estrias.",
+    "exposicoes": [],
+    "serie": null,
+    "edicoes": [
+      {
+        "nome": "Grande formato",
+        "formato": "82 × 142 cm",
+        "papel": "Canson Infinity Studio Enhanced 210 g/m²",
+        "processo": "Impressão Fine Art pigmentada",
+        "impressora": null,
+        "montagem": "Impressão aplicada sobre foamboard acid-free, com reforço estrutural posterior em dupla camada, sem passe-partout",
+        "acabamento": "Moldura com vidro alemão antirreflexo"
+      },
+      {
+        "nome": "A3+",
+        "formato": "A3+ · 32,9 × 48,3 cm (imagem com cerca de 23 × 41 cm)",
+        "papel": "Hahnemühle Photo Rag 308 g/m²",
+        "processo": "Impressão Fine Art pigmentada",
+        "impressora": "Canon imagePROGRAF PRO-1100",
+        "montagem": "Passe-partout e suporte acid-free",
+        "acabamento": "Moldura com vidro antirreflexo"
+      },
+      {
+        "nome": "A4",
+        "formato": "A4 · 21 × 29,7 cm",
+        "papel": "Canson Matte Special Coated 230 g/m²",
+        "processo": "Impressão Fine Art pigmentada",
+        "impressora": "Canon imagePROGRAF PRO-1100",
+        "montagem": "Passe-partout sobre suporte acid-free",
+        "acabamento": "Moldura com vidro antirreflexo importado"
+      }
+    ]
+  },
+  {
+    "slug": "o-vento-tem-rosto",
+    "titulo": "O Vento Tem Rosto",
+    "ordem": 4,
+    "nucleo": "desenho-do-vento",
+    "papel": "apoio",
+    "local": "Lençóis Paracuruenses, Paracuru, Ceará",
+    "pais": "Brasil",
+    "ano": "2025",
+    "escala": "a2",
+    "foco": "50% 50%",
+    "curatorial": "Luz rasante sobre as dunas de Paracuru. Cada sombra revela um relevo que no dia seguinte já não estará ali. A fotografia guarda um desenho que o vento já desfez.",
+    "historia": [
+      "O vento passa.",
+      "A areia fica.",
+      "Mas não fica igual.",
+      "Em Paracuru, as dunas parecem mudar de expressão conforme a luz atravessa suas curvas. Um rosto aparece. Depois um corpo. Uma máscara. Um animal. O olho encontra aquilo que talvez nunca tenha estado ali.",
+      "A ciência chama isso de pareidolia.",
+      "O Ceará, provavelmente, chamaria apenas de vento fazendo arte.",
+      "E talvez esteja certo.",
+      "Porque ali a natureza desenha, apaga e começa de novo todos os dias. Sem assinatura. Sem testemunha. Sem qualquer preocupação em ser entendida.",
+      "A gente é que olha para a areia e começa a enxergar histórias."
+    ],
+    "alt": "Vista aérea de dunas em luz rasante de fim de tarde, com cristas douradas e sombras profundas formando ondulações; faixa de vegetação escura no alto.",
+    "exposicoes": [],
+    "serie": null,
+    "edicoes": [
+      {
+        "nome": "A2",
+        "formato": "A2 · 42 × 59,4 cm",
+        "papel": "Hahnemühle Museum Etching 350 g/m²",
+        "processo": "Impressão Fine Art pigmentada",
+        "impressora": "Canon imagePROGRAF PRO-1100",
+        "montagem": "Passe-partout e foamboard acid-free",
+        "acabamento": "Moldura preta com vidro antirreflexo importado"
+      }
+    ]
+  },
+  {
+    "slug": "viver-e-navegar",
+    "titulo": "Viver é Navegar",
+    "ordem": 5,
+    "nucleo": "desenho-do-vento",
+    "papel": "apoio",
+    "local": "Fortim, Ceará",
+    "pais": "Brasil",
+    "ano": "2025",
+    "escala": "a2",
+    "foco": "50% 70%",
+    "curatorial": "Quase toda a imagem é água. O barco, pequeno no terço inferior, dá à cor a escala de que ela precisa para virar paisagem. Uma fotografia de respiro, em que o olho não sabe bem onde termina o mar e começa o céu, e não precisa saber.",
+    "historia": [
+      "Tem dia em que o mar acorda de bom humor.",
+      "A água clareia, a areia parece boiar no horizonte e um pequeno barco atravessa o azul sem pressa, como se soubesse uma coisa que a gente vive esquecendo.",
+      "Lá em cima, o olho se confunde.",
+      "Não sabe mais onde termina o mar, onde começa o céu, nem se aquela faixa clara é areia, espuma ou miragem.",
+      "Ainda bem.",
+      "Nem tudo precisa ser entendido.",
+      "Às vezes basta vento bom, água quente, uma vela cheia e algum rumo.",
+      "Porque viver talvez seja isso.",
+      "Não dominar o mar.",
+      "Aprender a navegar."
+    ],
+    "alt": "Vista aérea de mar azul-turquesa com faixas claras de areia e espuma no alto; no terço inferior, um pequeno barco a vela branca.",
+    "exposicoes": [],
+    "serie": null,
+    "edicoes": [
+      {
+        "nome": "A2",
+        "formato": "A2 · 42 × 59,4 cm",
+        "papel": "Hahnemühle Museum Etching 350 g/m²",
+        "processo": "Impressão Fine Art pigmentada",
+        "impressora": "Canon imagePROGRAF PRO-1100",
+        "montagem": "Passe-partout e foamboard acid-free",
+        "acabamento": "Moldura preta com vidro antirreflexo importado"
+      }
+    ]
+  },
+  {
+    "slug": "a-linha-de-piriquara",
+    "titulo": "A Linha de Piriquara",
+    "ordem": 6,
+    "nucleo": "desenho-do-vento",
+    "papel": "apoio",
+    "local": "Praia de Piriquara, Paracuru, Ceará",
+    "pais": "Brasil",
+    "ano": "2025",
+    "escala": "a4",
+    "foco": "50% 50%",
+    "curatorial": "Três faixas horizontais (vegetação, areia e mar) e uma fileira de coqueiros que parece traçada à mão. Uma obra pequena, de leitura imediata, feita para ser vista de perto.",
+    "historia": [
+      "Piriquara não faz curva para agradar ninguém.",
+      "Tem o verde de um lado, o mar do outro e, no meio, uma fileira de coqueiros plantada contra o vento como quem finca posição.",
+      "Vista de cima, a paisagem parece simples.",
+      "Mas simplicidade, no Ceará, costuma dar trabalho.",
+      "É areia movida pelo vento, coqueiro apanhando de maresia, vegetação agarrada no chão e o Atlântico inteiro batendo na frente.",
+      "A linha está ali.",
+      "Reta o bastante para parecer obra de homem.",
+      "Bruta o bastante para deixar claro que não é."
+    ],
+    "alt": "Paisagem costeira vista do alto: vegetação verde em primeiro plano, faixa de areia branca com uma fileira de coqueiros e o mar azul ao fundo.",
+    "exposicoes": [],
+    "serie": null,
+    "edicoes": [
+      {
+        "nome": "A4",
+        "formato": "A4 · 21 × 29,7 cm",
+        "papel": "Canson Matte Special Coated 230 g/m²",
+        "processo": "Impressão Fine Art pigmentada",
+        "impressora": "Canon imagePROGRAF PRO-1100",
+        "montagem": "Passe-partout sobre suporte acid-free",
+        "acabamento": "Moldura com vidro antirreflexo importado"
+      }
+    ]
+  },
+  {
+    "slug": "guerreiros-da-agua",
+    "titulo": "Guerreiros da Água",
+    "ordem": 7,
+    "nucleo": "quem-conhece-o-caminho",
+    "papel": "protagonista",
+    "local": "Território Haliti-Paresi, Campo Novo do Parecis, Mato Grosso",
+    "pais": "Brasil",
+    "ano": null,
+    "escala": "grande",
+    "foco": "40% 40%",
+    "curatorial": "Um corpo de cabeça para baixo entre o galho e o rio, uma fração de segundo antes da água. Em preto e branco e a 70 × 100 cm, a imagem tem a nitidez de um instante que não se repete.",
+    "historia": [
+      "Chamam de guerreiros.",
+      "Naquele dia, guerreavam apenas contra a gravidade.",
+      "Subiam nos galhos, mediam a correnteza com os olhos e se atiravam no rio com aquela confiança de quem conhece a água não como paisagem, mas como território.",
+      "Um salta. Outro espera. Os demais já sabem que serão os próximos.",
+      "A fotografia congelou justamente o instante mais improvável: o corpo de cabeça para baixo, entre árvore e rio, antes que a água o recebesse.",
+      "Talvez liberdade seja uma coisa parecida.",
+      "Conhecer tão bem o lugar onde se vive que até cair nele vira brincadeira."
+    ],
+    "alt": "Fotografia em preto e branco: jovens em silhueta sobre os galhos de uma árvore à beira de um rio; um deles salta de cabeça para baixo em direção à água, enquanto outro já está no rio.",
+    "exposicoes": [
+      "Bienal de Arte de Brasília, 2024"
+    ],
+    "serie": null,
+    "edicoes": [
+      {
+        "nome": "Formato único",
+        "formato": "70 × 100 cm",
+        "papel": "Hahnemühle Photo Rag 308 g/m²",
+        "processo": "Impressão Fine Art pigmentada",
+        "impressora": null,
+        "montagem": "Impressão aplicada sobre foamboard acid-free, com reforço estrutural posterior em dupla camada, sem passe-partout",
+        "acabamento": "Moldura preta com vidro alemão antirreflexo"
+      }
+    ]
+  },
+  {
+    "slug": "oficio",
+    "titulo": "Ofício",
+    "ordem": 8,
+    "nucleo": "quem-conhece-o-caminho",
+    "papel": "apoio",
+    "local": "Curitiba, Paraná",
+    "pais": "Brasil",
+    "ano": null,
+    "escala": "a4",
+    "foco": "60% 70%",
+    "curatorial": "Uma abelha, um ramo de manjericão em flor e uma profundidade de campo mínima. Obra pequena, de intimidade, que responde com humor discreto às grandes paisagens do acervo: também aqui há alguém que conhece o caminho.",
+    "historia": [
+      "Uma abelha entre as pequenas flores do manjericão.",
+      "Nada ali é decorativo.",
+      "Ela procura alimento. A planta oferece o que tem. No caminho, quase sem intenção, acontece a polinização.",
+      "É um acordo antigo entre espécies que nunca precisaram assiná-lo.",
+      "Quanto mais observo as abelhas, mais me impressiona essa eficiência silenciosa: trabalham sem saber que sustentam muito mais do que a própria colmeia.",
+      "Talvez a natureza funcione tão bem justamente porque ninguém ali está preocupado em parecer importante."
+    ],
+    "alt": "Ramos de manjericão em flor sobre fundo escuro desfocado; uma abelha pousa entre as pequenas flores brancas, no terço inferior direito.",
+    "exposicoes": [],
+    "serie": null,
+    "edicoes": [
+      {
+        "nome": "A4",
+        "formato": "A4 · 21 × 29,7 cm",
+        "papel": "Canson Matte Special Coated 230 g/m²",
+        "processo": "Impressão Fine Art pigmentada",
+        "impressora": "Canon imagePROGRAF PRO-1100",
+        "montagem": "Passe-partout preto sobre suporte acid-free",
+        "acabamento": "Moldura com vidro antirreflexo importado"
+      }
+    ]
+  },
+  {
+    "slug": "a-cidade-suspensa",
+    "titulo": "A Cidade Suspensa",
+    "ordem": 9,
+    "nucleo": "quem-conhece-o-caminho",
+    "papel": "protagonista",
+    "local": "Curitiba, Paraná",
+    "pais": "Brasil",
+    "ano": "2014",
+    "escala": "grande",
+    "foco": "50% 50%",
+    "curatorial": "Reflexo e transparência se sobrepõem no vidro da antiga Torre da Telepar até que não se saiba mais o que está dentro e o que está fora. É a fotografia mais gráfica do acervo, e a que mais pede tempo de quem olha.",
+    "historia": [
+      "Do alto da antiga Torre da Telepar, Curitiba parece inteira.",
+      "Mas não está.",
+      "No vidro, surgem outras presenças. Pessoas atravessam prédios, caminham pelo céu e ocupam lugares onde não deveriam estar.",
+      "A cidade vira reflexo.",
+      "O reflexo vira cidade.",
+      "E, por alguns segundos, já não se sabe mais onde termina uma e começa a outra.",
+      "Curitiba sempre teve esse talento para esconder uma segunda cidade dentro da primeira.",
+      "Nesta fotografia, ela resolveu aparecer."
+    ],
+    "alt": "Fotografia em preto e branco feita através de um vidro: silhuetas de pessoas refletidas se sobrepõem à vista de prédios de Curitiba, com áreas de luz intensa no piso.",
+    "exposicoes": [
+      "Bienal de Arte de Brasília, 2024"
+    ],
+    "serie": "Fotografias em preto e branco",
+    "edicoes": [
+      {
+        "nome": "Formato único",
+        "formato": "70 × 100 cm",
+        "papel": "Canson Infinity Studio Enhanced 210 g/m²",
+        "processo": "Impressão Fine Art pigmentada em preto e branco",
+        "impressora": "Canon imagePROGRAF PRO-4600",
+        "montagem": "Impressão aplicada sobre foamboard acid-free, com reforço estrutural posterior em dupla camada, sem passe-partout",
+        "acabamento": "Moldura com vidro alemão antirreflexo"
+      }
+    ]
+  },
+  {
+    "slug": "a-taca",
+    "titulo": "A Taça",
+    "ordem": 10,
+    "nucleo": "o-que-permanece",
+    "papel": "apoio",
+    "local": "Parque Estadual de Vila Velha, Ponta Grossa, Paraná",
+    "pais": "Brasil",
+    "ano": null,
+    "escala": "a2",
+    "foco": "50% 40%",
+    "curatorial": "A formação mais conhecida dos Campos Gerais, em preto e branco, contra um céu riscado de nuvens. A fotografia trata a pedra como se trata um retrato: de frente, inteira, com o peso do tempo que ela atravessou.",
+    "historia": [
+      "Antes da estrada asfaltada, antes do mapa turístico, antes de virar cartão-postal, ela já estava ali.",
+      "Pedra, vento, chuva e tempo.",
+      "A Taça tem alguma coisa de sentinela dos Campos Gerais. Viu tropeiro passar, viu o Paraná crescer ao redor e continuou imóvel, como certas coisas que não precisam sair do lugar para atravessar a história.",
+      "Quem é daqui reconhece de longe.",
+      "Não é só uma formação rochosa. É paisagem afetiva.",
+      "Um pedaço do Paraná que cabe na parede, mas continua enorme."
+    ],
+    "alt": "Fotografia vertical em preto e branco da formação rochosa A Taça, no Parque Estadual de Vila Velha, com base estreita e topo largo, palmeiras ao lado e céu com nuvens em faixas.",
+    "exposicoes": [],
+    "serie": null,
+    "edicoes": [
+      {
+        "nome": "A2",
+        "formato": "A2 · 42 × 59,4 cm",
+        "papel": "Hahnemühle Museum Etching 350 g/m²",
+        "processo": "Impressão Fine Art pigmentada",
+        "impressora": "Canon imagePROGRAF PRO-1100",
+        "montagem": "Passe-partout e foamboard acid-free",
+        "acabamento": "Moldura com vidro antirreflexo"
+      }
+    ]
+  },
+  {
+    "slug": "entre-a-tormenta-e-a-luz",
+    "titulo": "Entre a Tormenta e a Luz",
+    "ordem": 11,
+    "nucleo": "o-que-permanece",
+    "papel": "apoio",
+    "local": "Baía de Guaraqueçaba, Paraná",
+    "pais": "Brasil",
+    "ano": null,
+    "escala": "a3",
+    "foco": "50% 55%",
+    "curatorial": "Um pôr do sol, sim. Mas depois de uma tempestade atravessada num catamarã, com a Serra do Mar recortada no horizonte. É a cor mais intensa do acervo, e a única que vem acompanhada de alívio.",
+    "historia": [
+      "Pouco antes, o céu tinha outra intenção.",
+      "Voltávamos de Guaraqueçaba para Paranaguá, de carona num catamarã, depois de atravessar uma tempestade que por alguns momentos fez o mar parecer grande demais e o barco, pequeno demais.",
+      "Então aconteceu aquilo que a natureza às vezes faz sem qualquer cerimônia.",
+      "Abriu-se.",
+      "A Serra do Mar apareceu no horizonte em silêncio, recortada por uma luz quase improvável. O mesmo céu que minutos antes ameaçava agora incendiava a baía.",
+      "Pôr do sol é uma das fotografias mais feitas do mundo.",
+      "Ainda assim, há dias em que ele merece ser fotografado outra vez.",
+      "Talvez porque a beleza não esteja apenas naquilo que vemos.",
+      "Às vezes, está também em saber de onde acabamos de sair."
+    ],
+    "alt": "Pôr do sol sobre a Baía de Guaraqueçaba: faixa de luz vermelha e laranja no horizonte sob nuvens escuras, refletida em vermelho na água ondulada; silhueta da serra ao fundo.",
+    "exposicoes": [],
+    "serie": null,
+    "edicoes": [
+      {
+        "nome": "A3+",
+        "formato": "A3+ · 32,9 × 48,3 cm",
+        "papel": "Hahnemühle Photo Rag 308 g/m²",
+        "processo": "Impressão Fine Art pigmentada",
+        "impressora": "Canon imagePROGRAF PRO-1100",
+        "montagem": "Passe-partout e foamboard acid-free",
+        "acabamento": "Moldura preta com vidro antirreflexo importado"
+      }
+    ]
+  },
+  {
+    "slug": "antes-que-o-dia-comece",
+    "titulo": "Antes que o Dia Comece",
+    "ordem": 12,
+    "nucleo": "quem-conhece-o-caminho",
+    "papel": "encerramento",
+    "local": "Pontal do Sul, Paraná",
+    "pais": "Brasil",
+    "ano": null,
+    "escala": "a3",
+    "foco": "50% 60%",
+    "curatorial": "Dois homens empurram um barco para o mar sob um céu ainda indeciso. A fotografia fecha o acervo porque é um começo, e porque mostra um trabalho que acontece todos os dias antes que alguém acorde para vê-lo.",
+    "historia": [
+      "Ainda era cedo demais para o dia ter certeza de si.",
+      "No horizonte, o céu começava a clarear devagar. Na areia, dois homens empurravam um barco para o mar como quem repete um gesto aprendido antes mesmo de saber explicar.",
+      "No litoral, muita coisa acontece antes que o resto do mundo acorde.",
+      "O barco entra. A água responde. A primeira luz aparece.",
+      "E, por alguns minutos, ninguém parece ter pressa.",
+      "Há uma espécie de sabedoria nisso: sair antes do barulho, trabalhar antes da urgência e confiar que o mar, embora nunca prometa nada, às vezes devolve o suficiente.",
+      "Naquela manhã, fiquei olhando enquanto o barco avançava.",
+      "Parecia só o começo de mais um dia.",
+      "Mas certos começos carregam o mundo inteiro dentro deles."
+    ],
+    "alt": "Amanhecer em Pontal do Sul: dois homens empurram um pequeno barco de pesca na beira do mar, sob céu de nuvens escuras e uma faixa de luz alaranjada no horizonte; a areia molhada reflete o céu.",
+    "exposicoes": [],
+    "serie": null,
+    "edicoes": [
+      {
+        "nome": "A3+",
+        "formato": "A3+ · 32,9 × 48,3 cm",
+        "papel": "Hahnemühle Photo Rag 308 g/m²",
+        "processo": "Impressão Fine Art pigmentada",
+        "impressora": "Canon imagePROGRAF PRO-1100",
+        "montagem": "Passe-partout acid-free sobre suporte de conservação",
+        "acabamento": "Moldura preta com vidro alemão antirreflexo"
+      }
+    ]
+  }
+]
