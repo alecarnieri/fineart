@@ -19,12 +19,18 @@
       "id": "quem-conhece-o-caminho",
       "nome": "Quem Conhece o Caminho",
       "numero": "II",
-      "texto": "Meninos que se atiram no rio, uma abelha no manjericão, passantes refletidos no vidro de uma torre, um barco empurrado para o mar antes do dia. Gente (e bicho) que sabe exatamente para onde vai. O fotógrafo chega de fora e presta atenção; eles já estavam ali muito antes da fotografia."
+      "texto": "Um pescador com a rede na lagoa, o café lançado contra o céu, um retrato diante do ipê, meninos que se atiram no rio, uma abelha no manjericão, um barco empurrado para o mar antes do dia. Gente (e bicho) que sabe exatamente para onde vai. O fotógrafo chega de fora e presta atenção; eles já estavam ali muito antes da fotografia."
+    },
+    {
+      "id": "cidades-em-camadas",
+      "nome": "Cidades em Camadas",
+      "numero": "III",
+      "texto": "Passantes refletidos no vidro de uma torre, um homem e um cachorro atravessando uma ponte em Amsterdã, uma frase pintada na parede de um galpão. As fotografias urbanas do acervo, todas em preto e branco: a cidade como um texto que se lê em camadas."
     },
     {
       "id": "o-que-permanece",
       "nome": "O Que Permanece",
-      "numero": "III",
+      "numero": "IV",
       "texto": "A pedra que viu o tropeiro passar, a ave sobre uma duna sem dono, a baía que se abre depois da tempestade. Paisagens que não precisam sair do lugar para atravessar o tempo."
     }
   ]

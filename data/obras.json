@@ -250,9 +250,119 @@
     ]
   },
   {
+    "slug": "o-oficio-das-aguas",
+    "titulo": "O Ofício das Águas",
+    "ordem": 7,
+    "nucleo": "quem-conhece-o-caminho",
+    "papel": "protagonista",
+    "local": "Lagoa da Taíba, Ceará",
+    "pais": "Brasil",
+    "ano": null,
+    "escala": "a2",
+    "foco": "55% 40%",
+    "curatorial": "Retrato de trabalho, não de pose. A rede ainda escorrendo, o corpo dentro da água até a cintura, o olhar já em outra direção. A fotografia guarda um saber que não está em nenhum manual e, por isso mesmo, quase nunca é guardado.",
+    "historia": [
+      "No fim da tarde, Seu Antônio entra na lagoa como quem entra em território conhecido.",
+      "Leva a rede, o corpo e uma sabedoria que não se aprende em manual. Sabe onde pisa, onde o fundo muda, onde a água engana e onde o peixe passa.",
+      "Eu fui atrás da fotografia. Ele foi atrás do almoço.",
+      "E talvez esteja aí toda a diferença.",
+      "Seu Antônio passa por ali quase todos os dias. Onde eu via obstáculo, ele via caminho. Onde eu procurava enquadramento, ele procurava sustento.",
+      "Há um Brasil que vive assim, sem cerimônia. Não posa, não anuncia, não pede licença.",
+      "Só segue.",
+      "E às vezes, por alguns segundos, a luz acerta, a rede sobe, o homem para no meio da água e esse Brasil permite ser visto."
+    ],
+    "alt": "Pescador de boné, dentro da lagoa até a cintura, segura uma rede de pesca branca e molhada; luz de fim de tarde, céu claro e coqueiros no horizonte.",
+    "exposicoes": [],
+    "serie": null,
+    "edicoes": [
+      {
+        "nome": "A2",
+        "formato": "A2 · 42 × 59,4 cm",
+        "papel": "Hahnemühle Museum Etching 350 g/m²",
+        "processo": "Impressão Fine Art pigmentada",
+        "impressora": "Canon imagePROGRAF PRO-1100",
+        "montagem": "Passe-partout e foamboard acid-free",
+        "acabamento": "Vidro alemão antirreflexo"
+      }
+    ]
+  },
+  {
+    "slug": "o-ceu-do-cafe",
+    "titulo": "O Céu do Café",
+    "ordem": 8,
+    "nucleo": "quem-conhece-o-caminho",
+    "papel": "apoio",
+    "local": "Fazenda Rancho Flora Café, Lupionópolis, Paraná",
+    "pais": "Brasil",
+    "ano": "2017",
+    "escala": "a2",
+    "foco": "50% 40%",
+    "curatorial": "O grão no ar, a peneira embaixo, o homem quase escondido pelo próprio gesto. O preto e branco tira da cena o pitoresco e deixa só o movimento, que é o que de fato se repete há gerações.",
+    "historia": [
+      "O café nasce da terra, mas por um segundo parece pertencer ao céu.",
+      "No terreiro, o gesto é trabalho. Erguer, separar, limpar, repetir. Um movimento aprendido no corpo antes de virar fotografia.",
+      "Então o grão sobe.",
+      "Por um instante, aquilo que sustenta a lavoura, move famílias e atravessa gerações deixa de ser apenas colheita. Vira chuva ao contrário. Vira desenho. Vira quase constelação.",
+      "Há muito do Brasil nesse gesto. A terra embaixo. O homem no meio. E o fruto do trabalho lançado ao alto.",
+      "Depois tudo volta ao chão. Como sempre volta.",
+      "Mas a fotografia fica exatamente naquele instante em que o trabalho, sem deixar de ser trabalho, parece poesia."
+    ],
+    "alt": "Fotografia em preto e branco de um trabalhador lançando grãos de café para o alto com uma peneira; os grãos formam uma nuvem escura contra o céu, sobre a lavoura.",
+    "exposicoes": [],
+    "serie": null,
+    "edicoes": [
+      {
+        "nome": "A2",
+        "formato": "A2 · 42 × 59,4 cm",
+        "papel": "Hahnemühle Museum Etching 350 g/m²",
+        "processo": "Impressão Fine Art pigmentada",
+        "impressora": "Canon imagePROGRAF PRO-1100",
+        "montagem": "Passe-partout e foamboard acid-free",
+        "acabamento": "Moldura preta com vidro antirreflexo importado"
+      }
+    ]
+  },
+  {
+    "slug": "antes-de-nos",
+    "titulo": "Antes de Nós",
+    "ordem": 9,
+    "nucleo": "quem-conhece-o-caminho",
+    "papel": "apoio",
+    "local": "Campo Novo do Parecis, Mato Grosso",
+    "pais": "Brasil",
+    "ano": null,
+    "escala": "a2",
+    "foco": "50% 35%",
+    "curatorial": "Cocar, ipê, céu azul: a cor chega primeiro. Mas a imagem se resolve no olhar, que é o que permanece depois que as cores se acomodam. É o retrato mais frontal do acervo e o que mais devolve a atenção de quem olha.",
+    "historia": [
+      "Eu estava em campo com Zig Koch, fotografando entre os Haliti-Paresi.",
+      "Primeiro vieram as cores: o céu, o ipê, as penas, a pele.",
+      "Depois vieram os olhos.",
+      "E aí todo o resto virou detalhe.",
+      "Há gente que posa para uma fotografia.",
+      "Há gente que simplesmente carrega tempo, território e história no rosto.",
+      "Eu estava ali para fazer um retrato.",
+      "Ele já era presença."
+    ],
+    "alt": "Retrato de um homem Haliti-Paresi sorridente, com cocar de penas azuis, amarelas e vermelhas e veste com padrão de pele de onça, diante de um ipê amarelo e do céu azul.",
+    "exposicoes": [],
+    "serie": null,
+    "edicoes": [
+      {
+        "nome": "A2",
+        "formato": "A2 · 42 × 59,4 cm",
+        "papel": "Hahnemühle Museum Etching 350 g/m²",
+        "processo": "Impressão Fine Art pigmentada",
+        "impressora": "Canon imagePROGRAF PRO-1100",
+        "montagem": "Passe-partout e foamboard acid-free",
+        "acabamento": "Moldura preta com vidro antirreflexo importado"
+      }
+    ]
+  },
+  {
     "slug": "guerreiros-da-agua",
     "titulo": "Guerreiros da Água",
-    "ordem": 7,
+    "ordem": 10,
     "nucleo": "quem-conhece-o-caminho",
     "papel": "protagonista",
     "local": "Território Haliti-Paresi, Campo Novo do Parecis, Mato Grosso",
@@ -290,7 +400,7 @@
   {
     "slug": "oficio",
     "titulo": "Ofício",
-    "ordem": 8,
+    "ordem": 11,
     "nucleo": "quem-conhece-o-caminho",
     "papel": "apoio",
     "local": "Curitiba, Paraná",
@@ -325,8 +435,8 @@
   {
     "slug": "a-cidade-suspensa",
     "titulo": "A Cidade Suspensa",
-    "ordem": 9,
-    "nucleo": "quem-conhece-o-caminho",
+    "ordem": 12,
+    "nucleo": "cidades-em-camadas",
     "papel": "protagonista",
     "local": "Curitiba, Paraná",
     "pais": "Brasil",
@@ -362,9 +472,90 @@
     ]
   },
   {
+    "slug": "the-quiet-walk",
+    "titulo": "The Quiet Walk",
+    "ordem": 13,
+    "nucleo": "cidades-em-camadas",
+    "papel": "protagonista",
+    "local": "Amsterdã",
+    "pais": "Países Baixos",
+    "ano": "2015",
+    "escala": "grande",
+    "foco": "45% 60%",
+    "curatorial": "Um homem, um cachorro, uma ponte e, atrás deles, Amsterdã inteira em camadas até a torre da Westerkerk. A fotografia do primeiro dia numa cidade desconhecida, e uma das primeiras em que o autor percebeu que não precisava entender um lugar para fotografá-lo.",
+    "historia": [
+      "Era meu primeiro dia em Amsterdã.",
+      "Eu estava perdido, com frio e tentando entender uma cidade que parecia funcionar segundo regras que ninguém tinha me contado.",
+      "Bicicletas por toda parte. Canal, chuva, fachadas estreitas, gente passando como se soubesse exatamente para onde ia.",
+      "Eu não sabia.",
+      "Então, no meio daquela desorientação, aconteceu essa cena.",
+      "Um homem atravessando a ponte com o cachorro. Nada extraordinário. E justamente por isso, tudo extraordinário.",
+      "Atrás deles, Amsterdã inteira se empilhava em camadas: bicicletas, barcos, reflexos, árvores, prédios antigos, a torre da Westerkerk no eixo, a água cortando a cidade ao meio.",
+      "Eu estava tentando encontrar meu caminho.",
+      "Eles só estavam caminhando.",
+      "Talvez por isso essa tenha sido uma das primeiras fotografias em que senti que não precisava entender uma cidade para fotografá-la.",
+      "Bastava prestar atenção."
+    ],
+    "alt": "Fotografia em preto e branco de um homem de casaco longo atravessando uma ponte molhada com um cachorro, diante de bicicletas estacionadas; ao fundo, canal, árvores e a torre da Westerkerk, em Amsterdã.",
+    "exposicoes": [
+      "Bienal de Arte de Brasília, 2024"
+    ],
+    "serie": "Fotografias em preto e branco",
+    "edicoes": [
+      {
+        "nome": "Formato único",
+        "formato": "70 × 100 cm",
+        "papel": "Canson Fine Art",
+        "processo": "Impressão Fine Art pigmentada em preto e branco",
+        "impressora": "Canon imagePROGRAF PRO-4600",
+        "montagem": "Impressão aplicada sobre foamboard acid-free, com reforço estrutural posterior em dupla camada, sem passe-partout",
+        "acabamento": "Moldura com vidro antirreflexo importado"
+      }
+    ]
+  },
+  {
+    "slug": "make-art-not-euros",
+    "titulo": "Make Art, Not Euros",
+    "ordem": 14,
+    "nucleo": "cidades-em-camadas",
+    "papel": "apoio",
+    "local": "Amsterdam-Noord, Amsterdã",
+    "pais": "Países Baixos",
+    "ano": null,
+    "escala": "a2",
+    "foco": "50% 40%",
+    "curatorial": "A frase na parede faz metade do trabalho; o enquadramento frontal e seco faz a outra. Uma fotografia sobre arte e dinheiro, oferecida como obra de arte, e plenamente consciente disso.",
+    "historia": [
+      "Do outro lado do IJ, Amsterdã perde um pouco da delicadeza de cartão-postal.",
+      "Aparecem galpões, tijolos, ferrugem, paredes enormes e aquela beleza que não pede autorização ao urbanismo.",
+      "Foi ali que encontrei a frase: MAKE ART, NOT €.",
+      "Curta, insolente e bastante europeia para reclamar do dinheiro usando o próprio símbolo dele.",
+      "Mas havia verdade naquela parede.",
+      "Porque arte e dinheiro vivem uma relação curiosa: um precisa do outro, mas nenhum gosta muito de admitir.",
+      "O prédio envelhece. A tinta descasca. A cidade muda.",
+      "A provocação continua ali.",
+      "Talvez porque certas frases não sejam feitas para durar na parede.",
+      "São feitas para incomodar quem passa."
+    ],
+    "alt": "Fotografia em preto e branco da fachada de um galpão de tijolos em Amsterdam-Noord com a frase MAKE ART NOT € pintada em grandes letras brancas.",
+    "exposicoes": [],
+    "serie": null,
+    "edicoes": [
+      {
+        "nome": "A2",
+        "formato": "A2 · 42 × 59,4 cm",
+        "papel": "Hahnemühle Museum Etching 350 g/m²",
+        "processo": "Impressão Fine Art pigmentada",
+        "impressora": "Canon imagePROGRAF PRO-1100",
+        "montagem": "Passe-partout e foamboard acid-free",
+        "acabamento": "Moldura preta com vidro antirreflexo importado"
+      }
+    ]
+  },
+  {
     "slug": "a-taca",
     "titulo": "A Taça",
-    "ordem": 10,
+    "ordem": 15,
     "nucleo": "o-que-permanece",
     "papel": "apoio",
     "local": "Parque Estadual de Vila Velha, Ponta Grossa, Paraná",
@@ -399,7 +590,7 @@
   {
     "slug": "entre-a-tormenta-e-a-luz",
     "titulo": "Entre a Tormenta e a Luz",
-    "ordem": 11,
+    "ordem": 16,
     "nucleo": "o-que-permanece",
     "papel": "apoio",
     "local": "Baía de Guaraqueçaba, Paraná",
@@ -437,7 +628,7 @@
   {
     "slug": "antes-que-o-dia-comece",
     "titulo": "Antes que o Dia Comece",
-    "ordem": 12,
+    "ordem": 17,
     "nucleo": "quem-conhece-o-caminho",
     "papel": "encerramento",
     "local": "Pontal do Sul, Paraná",

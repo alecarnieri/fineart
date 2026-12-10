@@ -11,7 +11,7 @@ A Casa Carnieri atende arquitetos, designers de interiores, hotéis, restaurante
 - **Composição**, quando o projeto pede mais de uma obra no mesmo espaço;
 - **Instalação e frete**, combinados caso a caso.
 
-Algumas obras do acervo já foram pensadas para grande formato: *O Dono do Silêncio* e *Pele da Terra* em 100 × 150 cm, *O Olho da Duna* em 82 × 142 cm, *A Cidade Suspensa* e *Guerreiros da Água* em 70 × 100 cm. Outros formatos podem ser estudados com o autor, sempre respeitando o que a imagem suporta.
+Algumas obras do acervo já foram pensadas para grande formato: *O Dono do Silêncio* e *Pele da Terra* em 100 × 150 cm, *O Olho da Duna* em 82 × 142 cm, *A Cidade Suspensa*, *Guerreiros da Água* e *The Quiet Walk* em 70 × 100 cm. Outros formatos podem ser estudados com o autor, sempre respeitando o que a imagem suporta.
 
 Uma ressalva, que é também uma garantia: a fotografia não é ajustada para combinar com o sofá. O projeto escolhe a obra; a obra continua sendo do autor.
 

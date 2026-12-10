@@ -28,10 +28,10 @@ Publicação inicial: dezembro de 2026.
 
 ## Conteúdo publicado
 
-- Páginas: início, obras, 12 páginas de obra, o artista, impressão Fine Art, colecionadores e projetos, como adquirir, contato, privacidade e 404.
-- Obras publicadas, em ordem curatorial: O Dono do Silêncio (abertura), Pele da Terra, O Olho da Duna, O Vento Tem Rosto, Viver é Navegar, A Linha de Piriquara, Guerreiros da Água, Ofício, A Cidade Suspensa, A Taça, Entre a Tormenta e a Luz e Antes que o Dia Comece (encerramento).
-- Três núcleos: O Desenho do Vento, Quem Conhece o Caminho e O Que Permanece.
-- Catálogo PDF digital, 32 páginas, cerca de 9,4 MB, com links de WhatsApp, e-mail, Instagram e site.
+- Páginas: início, obras, 17 páginas de obra, o artista, impressão Fine Art, colecionadores e projetos, como adquirir, contato, privacidade e 404.
+- Obras publicadas (17), em ordem curatorial: O Dono do Silêncio (abertura), Pele da Terra, O Olho da Duna, O Vento Tem Rosto, Viver é Navegar, A Linha de Piriquara, O Ofício das Águas, O Céu do Café, Antes de Nós, Guerreiros da Água, Ofício, A Cidade Suspensa, The Quiet Walk, Make Art, Not Euros, A Taça, Entre a Tormenta e a Luz e Antes que o Dia Comece (encerramento).
+- Quatro núcleos: O Desenho do Vento, Quem Conhece o Caminho, Cidades em Camadas e O Que Permanece.
+- Catálogo PDF digital, 40 páginas, cerca de 13,3 MB, com links de WhatsApp, e-mail, Instagram e site.
 
 ## Decisões públicas
 
@@ -39,7 +39,7 @@ Publicação inicial: dezembro de 2026.
 - Edição, tiragem e disponibilidade não são publicadas: são confirmadas individualmente.
 - Informações sobre autenticidade e documentação são apresentadas na consulta individual.
 - O ano só aparece quando está confirmado.
-- Parte do acervo permanece fora da versão pública até a confirmação de informações de autoria e de autorização de imagem. Essas obras continuam preservadas no acervo do autor.
+- Todas as obras do acervo estão publicadas, por decisão do autor.
 - Obras disponíveis apenas em resolução de tela aparecem em tamanho moderado no site e no catálogo.
 - Não há analytics, pixels, cookies de rastreamento, pop-ups nem widgets de terceiros.
 - Contato por WhatsApp (link `wa.me` com mensagem pronta), e-mail (`mailto:`) e Instagram, sempre por ação do visitante.
@@ -53,7 +53,7 @@ Publicação inicial: dezembro de 2026.
 | Instalação limpa a partir de um clone do repositório + build | ok |
 | Larguras 320, 375, 390, 430, 768, 1024, 1440 e 1920 px em 11 páginas | sem rolagem horizontal nem elementos cortados |
 | Menu móvel: abre, fecha, Esc, foco, rolagem própria | ok |
-| Produção: 20 rotas públicas | 200 |
+| Produção: 25 rotas públicas | 200 |
 | Produção: rota inexistente e arquivos de fonte (`/data`, `/src`, `/package.json`…) | 404 |
 | Produção: sitemap, robots, PDF, Open Graph, fontes, AVIF | ok |
 | Headers: CSP, HSTS, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy | presentes |
@@ -76,4 +76,5 @@ Publicação inicial: dezembro de 2026.
 |---|---|
 | `884f6d1` | primeira publicação do site e do catálogo |
 | `c017c9d` | relatório de publicação e ligação do deploy contínuo |
-| (este) | verificação do deploy contínuo a partir do GitHub |
+| `8e97234` | verificação do deploy contínuo a partir do GitHub |
+| (este) | acervo completo: 17 obras em quatro núcleos; catálogo com 40 páginas |
