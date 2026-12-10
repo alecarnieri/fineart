@@ -12,6 +12,7 @@
 | Pasta publicada | `dist` |
 | Node | 22 (definido em `netlify.toml`) |
 | Instalação | automática pela Netlify (`npm ci`, a partir do `package-lock.json`) |
+| Ligação com o GitHub | deploy key somente leitura no repositório + webhook de push para a Netlify |
 
 ## Deploy automático
 

@@ -1,0 +1,71 @@
+# Relatório de publicação · Casa Carnieri Fine Art
+
+Publicação inicial: dezembro de 2026.
+
+## Endereços
+
+| Item | Valor |
+|---|---|
+| URL pública | https://alecarnieri-fineart.netlify.app |
+| Repositório | https://github.com/alecarnieri/fineart |
+| Projeto Netlify | `alecarnieri-fineart` (equipe Alexandre Carnieri) |
+| Branch de produção | `main` |
+| HTTPS | ativo, com redirecionamento automático de HTTP e HSTS |
+
+## Build
+
+| Item | Valor |
+|---|---|
+| Framework | gerador estático próprio em Node.js, sem framework |
+| Node | 22 na Netlify (`netlify.toml`); compatível com 20 ou superior |
+| Gerenciador de pacotes | npm (`package-lock.json`) |
+| Instalação | `npm ci` |
+| Build | `npm run build` |
+| Pasta publicada | `dist` |
+| Variáveis obrigatórias | nenhuma |
+| Rotas | uma pasta por página (URLs limpas), sem fallback de SPA; páginas inexistentes recebem 404 real |
+| Deploy contínuo | cada push em `main` dispara build e publicação (deploy key somente leitura + webhook de push) |
+
+## Conteúdo publicado
+
+- Páginas: início, obras, 12 páginas de obra, o artista, impressão Fine Art, colecionadores e projetos, como adquirir, contato, privacidade e 404.
+- Obras publicadas, em ordem curatorial: O Dono do Silêncio (abertura), Pele da Terra, O Olho da Duna, O Vento Tem Rosto, Viver é Navegar, A Linha de Piriquara, Guerreiros da Água, Ofício, A Cidade Suspensa, A Taça, Entre a Tormenta e a Luz e Antes que o Dia Comece (encerramento).
+- Três núcleos: O Desenho do Vento, Quem Conhece o Caminho e O Que Permanece.
+- Catálogo PDF digital, 32 páginas, cerca de 9,4 MB, com links de WhatsApp, e-mail, Instagram e site.
+
+## Decisões públicas
+
+- Valores não são exibidos no site nem no catálogo.
+- Edição, tiragem e disponibilidade não são publicadas: são confirmadas individualmente.
+- Informações sobre autenticidade e documentação são apresentadas na consulta individual.
+- O ano só aparece quando está confirmado.
+- Parte do acervo permanece fora da versão pública até a confirmação de informações de autoria e de autorização de imagem. Essas obras continuam preservadas no acervo do autor.
+- Obras disponíveis apenas em resolução de tela aparecem em tamanho moderado no site e no catálogo.
+- Não há analytics, pixels, cookies de rastreamento, pop-ups nem widgets de terceiros.
+- Contato por WhatsApp (link `wa.me` com mensagem pronta), e-mail (`mailto:`) e Instagram, sempre por ação do visitante.
+
+## Testes realizados
+
+| Teste | Resultado |
+|---|---|
+| Validação HTML (html-validate) em todas as páginas | sem erros |
+| Links e imagens internas (cerca de 1.870 referências) | 0 quebrados |
+| Instalação limpa a partir de um clone do repositório + build | ok |
+| Larguras 320, 375, 390, 430, 768, 1024, 1440 e 1920 px em 11 páginas | sem rolagem horizontal nem elementos cortados |
+| Menu móvel: abre, fecha, Esc, foco, rolagem própria | ok |
+| Produção: 20 rotas públicas | 200 |
+| Produção: rota inexistente e arquivos de fonte (`/data`, `/src`, `/package.json`…) | 404 |
+| Produção: sitemap, robots, PDF, Open Graph, fontes, AVIF | ok |
+| Headers: CSP, HSTS, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy | presentes |
+| Console do navegador em produção | sem erros |
+| Links de WhatsApp e e-mail por obra (título e URL codificados) | ok |
+| Metadados das imagens publicadas | apenas autoria e direitos autorais; sem localização ou número de série |
+| Busca por segredos e caminhos locais no repositório | nada encontrado |
+
+## Como atualizar
+
+- **Uma obra:** edite `data/obras.json` e, se for o caso, as imagens em `imagens/`. Veja o `README.md`.
+- **Os textos:** `conteudo/*.md`.
+- **O PDF:** `npm run catalogo`, depois `npm run build`.
+- **Publicar:** `git add -A && git commit -m "…" && git push`. A Netlify publica sozinha.
+- **Reverter:** na Netlify, **Deploys →** deploy anterior **→ Publish deploy**; ou `git revert <commit>` e push. Veja o `README_DEPLOY.md`.
