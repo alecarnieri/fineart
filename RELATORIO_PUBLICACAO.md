@@ -69,3 +69,11 @@ Publicação inicial: dezembro de 2026.
 - **O PDF:** `npm run catalogo`, depois `npm run build`.
 - **Publicar:** `git add -A && git commit -m "…" && git push`. A Netlify publica sozinha.
 - **Reverter:** na Netlify, **Deploys →** deploy anterior **→ Publish deploy**; ou `git revert <commit>` e push. Veja o `README_DEPLOY.md`.
+
+## Histórico
+
+| Commit | Descrição |
+|---|---|
+| `884f6d1` | primeira publicação do site e do catálogo |
+| `c017c9d` | relatório de publicação e ligação do deploy contínuo |
+| (este) | verificação do deploy contínuo a partir do GitHub |
