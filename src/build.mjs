@@ -410,7 +410,7 @@ function paginaObra(o, i) {
     </aside>
   </section>
 
-  <hr class="fio">
+  ${o.historia.length ? `<hr class="fio">
 
   <section class="bloco historia-bloco" aria-labelledby="t-hist">
     <div><p class="rotulo" id="t-hist">A fotografia</p></div>
@@ -418,7 +418,7 @@ function paginaObra(o, i) {
       ${o.historia.map((p) => `<p>${inline(p)}</p>`).join("\n      ")}
       <p class="assina">Alê Carnieri</p>
     </div>
-  </section>
+  </section>` : ""}
 
   ${det ? `<section class="bloco--curto detalhe" aria-labelledby="t-det">
     <p class="rotulo" id="t-det">Detalhe</p>

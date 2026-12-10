@@ -433,9 +433,37 @@
     ]
   },
   {
+    "slug": "a-lamparina",
+    "titulo": "A Lamparina",
+    "ordem": 12,
+    "nucleo": "quem-conhece-o-caminho",
+    "papel": "apoio",
+    "local": "Litoral do Ceará",
+    "pais": "Brasil",
+    "ano": null,
+    "escala": "a2",
+    "foco": "50% 55%",
+    "curatorial": "Maré baixa, fim do dia. Os barcos grandes esperam a água voltar; no pequeno, uma lamparina acesa e alguém que descansa sem pressa. Ao fundo, as torres eólicas giram no céu rosado: o vento que move o litoral inteiro passa por cima de quem conhece o tempo da maré.",
+    "historia": [],
+    "alt": "Barcos de pesca encalhados na maré baixa ao anoitecer; em primeiro plano, um barco pequeno com uma lamparina acesa no mastro e uma pessoa deitada no interior; ao fundo, barcos maiores, coqueiros e aerogeradores contra o céu rosado.",
+    "exposicoes": [],
+    "serie": null,
+    "edicoes": [
+      {
+        "nome": "A2",
+        "formato": "A2 · 42 × 59,4 cm",
+        "papel": "Hahnemühle Museum Etching 350 g/m²",
+        "processo": "Impressão Fine Art pigmentada",
+        "impressora": "Canon imagePROGRAF PRO-1100",
+        "montagem": "Passe-partout e foamboard acid-free",
+        "acabamento": "Moldura preta com vidro antirreflexo importado"
+      }
+    ]
+  },
+  {
     "slug": "a-cidade-suspensa",
     "titulo": "A Cidade Suspensa",
-    "ordem": 12,
+    "ordem": 13,
     "nucleo": "cidades-em-camadas",
     "papel": "protagonista",
     "local": "Curitiba, Paraná",
@@ -474,7 +502,7 @@
   {
     "slug": "the-quiet-walk",
     "titulo": "The Quiet Walk",
-    "ordem": 13,
+    "ordem": 14,
     "nucleo": "cidades-em-camadas",
     "papel": "protagonista",
     "local": "Amsterdã",
@@ -516,7 +544,7 @@
   {
     "slug": "make-art-not-euros",
     "titulo": "Make Art, Not Euros",
-    "ordem": 14,
+    "ordem": 15,
     "nucleo": "cidades-em-camadas",
     "papel": "apoio",
     "local": "Amsterdam-Noord, Amsterdã",
@@ -555,7 +583,7 @@
   {
     "slug": "a-taca",
     "titulo": "A Taça",
-    "ordem": 15,
+    "ordem": 16,
     "nucleo": "o-que-permanece",
     "papel": "apoio",
     "local": "Parque Estadual de Vila Velha, Ponta Grossa, Paraná",
@@ -590,7 +618,7 @@
   {
     "slug": "entre-a-tormenta-e-a-luz",
     "titulo": "Entre a Tormenta e a Luz",
-    "ordem": 16,
+    "ordem": 17,
     "nucleo": "o-que-permanece",
     "papel": "apoio",
     "local": "Baía de Guaraqueçaba, Paraná",
@@ -626,9 +654,37 @@
     ]
   },
   {
+    "slug": "o-trabocco",
+    "titulo": "O Trabocco",
+    "ordem": 18,
+    "nucleo": "o-que-permanece",
+    "papel": "apoio",
+    "local": "Pescara, Abruzzo",
+    "pais": "Itália",
+    "ano": null,
+    "escala": "a3",
+    "foco": "50% 60%",
+    "curatorial": "Madeira, corda e rede sobre o Adriático: o trabocco é uma máquina de pesca suspensa entre a pedra e o mar, feita de remendos e equilíbrio. Em preto e branco, sob um céu carregado, a estrutura parece frágil demais para resistir. E resiste.",
+    "historia": [],
+    "alt": "Fotografia em preto e branco de um trabocco, estrutura de pesca em madeira sobre palafitas, ligada às pedras da praia por uma passarela estreita; o mar agitado ao redor e um céu de nuvens densas ocupando a maior parte da imagem.",
+    "exposicoes": [],
+    "serie": "Fotografias em preto e branco",
+    "edicoes": [
+      {
+        "nome": "A3+",
+        "formato": "A3+ · 32,9 × 48,3 cm",
+        "papel": "Hahnemühle Photo Rag 308 g/m²",
+        "processo": "Impressão Fine Art pigmentada",
+        "impressora": "Canon imagePROGRAF PRO-1100",
+        "montagem": "Passe-partout e foamboard acid-free",
+        "acabamento": "Moldura preta com vidro antirreflexo importado"
+      }
+    ]
+  },
+  {
     "slug": "antes-que-o-dia-comece",
     "titulo": "Antes que o Dia Comece",
-    "ordem": 17,
+    "ordem": 19,
     "nucleo": "quem-conhece-o-caminho",
     "papel": "encerramento",
     "local": "Pontal do Sul, Paraná",

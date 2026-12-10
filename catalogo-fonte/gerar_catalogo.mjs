@@ -67,7 +67,7 @@ const dupla = (o) => {
   pg(`<div class="m"><p class="rot">Núcleo ${nucleo[o.nucleo].numero} · ${esc(nucleo[o.nucleo].nome)}</p>
     <h2 class="ttl">${esc(o.titulo)}</h2><p class="id">${esc(idLinha(o))} · Fotografia de Alê Carnieri</p>${selos(o)}
     <p class="lead">${esc(o.curatorial)}</p>
-    <div class="dois" style="margin-top:7mm"><div class="historia">${o.historia.map((p) => `<p>${inline(p)}</p>`).join("")}<p class="assina">Alê Carnieri</p></div>
+    <div class="dois" style="margin-top:7mm"><div class="historia">${o.historia.map((p) => `<p>${inline(p)}</p>`).join("")}${o.historia.length ? `<p class="assina">Alê Carnieri</p>` : ""}</div>
     <div>${ficha(o)}${cta(o)}</div></div></div>`);
   return ini;
 };

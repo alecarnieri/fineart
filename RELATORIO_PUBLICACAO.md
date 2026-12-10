@@ -28,10 +28,10 @@ Publicação inicial: dezembro de 2026.
 
 ## Conteúdo publicado
 
-- Páginas: início, obras, 17 páginas de obra, o artista, impressão Fine Art, colecionadores e projetos, como adquirir, contato, privacidade e 404.
-- Obras publicadas (17), em ordem curatorial: O Dono do Silêncio (abertura), Pele da Terra, O Olho da Duna, O Vento Tem Rosto, Viver é Navegar, A Linha de Piriquara, O Ofício das Águas, O Céu do Café, Antes de Nós, Guerreiros da Água, Ofício, A Cidade Suspensa, The Quiet Walk, Make Art, Not Euros, A Taça, Entre a Tormenta e a Luz e Antes que o Dia Comece (encerramento).
+- Páginas: início, obras, 19 páginas de obra, o artista, impressão Fine Art, colecionadores e projetos, como adquirir, contato, privacidade e 404.
+- Obras publicadas (19), em ordem curatorial: O Dono do Silêncio (abertura), Pele da Terra, O Olho da Duna, O Vento Tem Rosto, Viver é Navegar, A Linha de Piriquara, O Ofício das Águas, O Céu do Café, Antes de Nós, Guerreiros da Água, Ofício, A Lamparina, A Cidade Suspensa, The Quiet Walk, Make Art, Not Euros, A Taça, Entre a Tormenta e a Luz, O Trabocco e Antes que o Dia Comece (encerramento).
 - Quatro núcleos: O Desenho do Vento, Quem Conhece o Caminho, Cidades em Camadas e O Que Permanece.
-- Catálogo PDF digital, 40 páginas, cerca de 13,3 MB, com links de WhatsApp, e-mail, Instagram e site.
+- Catálogo PDF digital, 42 páginas, cerca de 14,2 MB, com links de WhatsApp, e-mail, Instagram e site.
 
 ## Decisões públicas
 
@@ -53,7 +53,7 @@ Publicação inicial: dezembro de 2026.
 | Instalação limpa a partir de um clone do repositório + build | ok |
 | Larguras 320, 375, 390, 430, 768, 1024, 1440 e 1920 px em 11 páginas | sem rolagem horizontal nem elementos cortados |
 | Menu móvel: abre, fecha, Esc, foco, rolagem própria | ok |
-| Produção: 25 rotas públicas | 200 |
+| Produção: 27 rotas públicas | 200 |
 | Produção: rota inexistente e arquivos de fonte (`/data`, `/src`, `/package.json`…) | 404 |
 | Produção: sitemap, robots, PDF, Open Graph, fontes, AVIF | ok |
 | Headers: CSP, HSTS, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy | presentes |
@@ -77,4 +77,5 @@ Publicação inicial: dezembro de 2026.
 | `884f6d1` | primeira publicação do site e do catálogo |
 | `c017c9d` | relatório de publicação e ligação do deploy contínuo |
 | `8e97234` | verificação do deploy contínuo a partir do GitHub |
-| (este) | acervo completo: 17 obras em quatro núcleos; catálogo com 40 páginas |
+| `3c196ae` | acervo completo: 17 obras em quatro núcleos; catálogo com 40 páginas |
+| (este) | O Trabocco e A Lamparina, com fichas provisórias; catálogo com 42 páginas |

@@ -1,6 +1,6 @@
 # O acervo
 
-São dezessete fotografias feitas entre o litoral do Paraná, o Nordeste, o Mato Grosso e Amsterdã. Drone e retrato, cor e preto e branco, duna e cidade. À primeira vista, um conjunto disperso. Visto de perto, ele responde quase sempre à mesma pergunta: quem conhece o lugar onde está?
+São dezenove fotografias feitas entre o litoral do Paraná, o Nordeste, o Mato Grosso, Amsterdã e o Adriático. Drone e retrato, cor e preto e branco, duna e cidade. À primeira vista, um conjunto disperso. Visto de perto, ele responde quase sempre à mesma pergunta: quem conhece o lugar onde está?
 
 O pescador que sabe onde o fundo da lagoa muda. Os meninos que caem no rio como quem cai em casa. A abelha que sabe cada flor do manjericão. Os homens que empurram o barco antes que o dia acorde. O vento que redesenha a duna todos os dias sem precisar de testemunha.
 
