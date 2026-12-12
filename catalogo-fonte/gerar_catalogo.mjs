@@ -128,7 +128,8 @@ pg(`<div class="m"><p class="rot">Do arquivo ao papel</p><h2 class="grande-t" st
 
 // impressão Fine Art e processo
 const imp = txt("impressao_fine_art.md").split(/^## /m).slice(1);
-const bloco = (s) => `<h2>${inline(s.split("\n")[0])}</h2>${md(s.split("\n").slice(1).join("\n"))}`;
+const absol = (html) => html.replace(/href="\/([^"]*)"/g, (m, r) => `href="${URL_SITE}/${r}"`);
+const bloco = (s) => `<h2>${inline(s.split("\n")[0])}</h2>${absol(md(s.split("\n").slice(1).join("\n")))}`;
 const pd = caixa("processo-prova-olho-da-duna", 70, 105);
 pg(`<div class="m"><p class="rot">Casa Carnieri</p><h2 class="grande-t">Impressão Fine Art</h2></div>` + img("processo-prova-olho-da-duna", "Alê Carnieri segura uma prova em grande formato de O Olho da Duna.", 18, 52, pd.w, pd.h) +
   `<div class="m" style="top:52mm;left:${(18 + pd.w + 9).toFixed(1)}mm"><div class="txt corpo">${imp.slice(0, 3).map(bloco).join("")}</div></div>`);

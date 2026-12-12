@@ -10,13 +10,13 @@ Porque cada aquisição é tratada individualmente: formato, papel, moldura, fre
 Edição, formatos e disponibilidade são confirmados individualmente. Informações sobre edição, autenticidade e documentação são apresentadas na consulta.
 
 ### A obra vem emoldurada?
-As obras são produzidas com montagem e moldura com vidro antirreflexo, conforme a ficha de cada uma. O acabamento pode ser conversado na consulta.
+Cada obra tem montagem e moldura definidas na sua ficha. O acabamento pode ser conversado na consulta.
 
 ### Posso escolher outro tamanho ou outro papel?
 Algumas obras já existem em mais de um formato. Outros tamanhos podem ser estudados com o autor, sempre de acordo com o que a imagem suporta. O papel é definido pela fotografia e faz parte da obra.
 
 ### Quanto tempo dura uma impressão Fine Art?
-Impressões com tintas pigmentadas sobre papéis de algodão e de conservação são feitas para durar muitas décadas quando protegidas de luz solar direta e umidade. Veja os cuidados com a obra.
+Tinta pigmentada e papel de conservação são escolhidos pela estabilidade, mas a duração depende da combinação de materiais e das condições em que a obra fica: luz, umidade e montagem. Veja os cuidados com a obra.
 
 ### Vocês enviam para outras cidades?
 Frete, embalagem e eventual instalação são combinados caso a caso, de acordo com o formato e o destino.

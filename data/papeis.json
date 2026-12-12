@@ -1,0 +1,122 @@
+{
+  "_leia": "Fonte única dos papéis e formatos do laboratório. Referência editorial informada pelo Alê (dez/2026), sem saldo em tempo real. Características conferidas nas fichas oficiais da Hahnemühle e, para o Studio Enhanced, na ficha do distribuidor. 'imagem' fica null até haver fotografia real com uso autorizado (veja 07_PENDENCIAS/registro_imagens_papeis.md).",
+  "formatos": {
+    "A4": { "nome": "A4", "medida": "21 × 29,7 cm", "tipo": "folha" },
+    "A3": { "nome": "A3", "medida": "29,7 × 42 cm", "tipo": "folha" },
+    "A3+": { "nome": "A3+", "medida": "32,9 × 48,3 cm", "tipo": "folha" },
+    "A2": { "nome": "A2", "medida": "42 × 59,4 cm", "tipo": "folha" },
+    "R24": { "nome": "Rolo 24″", "medida": "60,96 cm de largura nominal", "tipo": "rolo", "larguraCm": 60.96 },
+    "R44": { "nome": "Rolo 44″", "medida": "111,76 cm de largura nominal", "tipo": "rolo", "larguraCm": 111.76 }
+  },
+  "personalizados": [[50, 70], [60, 90], [70, 100], [80, 120], [100, 150]],
+  "grupos": [
+    { "id": "foscos", "nome": "Foscos de algodão", "texto": "Superfície fosca, sem reflexo, com textura delicada ou marcada conforme o papel." },
+    { "id": "naturais", "nome": "Fibras naturais", "texto": "A linha Natural Line da Hahnemühle combina algodão com fibras de bambu, cânhamo ou agave." },
+    { "id": "baryta", "nome": "Baryta e metálico", "texto": "Algodão com acabamento brilhante: mais contraste e profundidade, com a presença de um papel de fibra." },
+    { "id": "fotograficos", "nome": "Papéis fotográficos e de estúdio", "texto": "Superfícies lisas, de uso versátil, para fotografia, provas e grandes formatos." }
+  ],
+  "papeis": [
+    {
+      "id": "photo-rag-308", "grupo": "foscos",
+      "nome": "Hahnemühle Photo Rag", "gramatura": "308 g/m²", "curto": "Photo Rag 308",
+      "composicao": "100% algodão", "acabamento": "Fosco, branco",
+      "superficie": "Fosca, com uma textura de feltro delicada.",
+      "descricao": "Pode valorizar imagens com transições suaves de luz e tons delicados. Uma possibilidade versátil para fotografia em cor e em preto e branco.",
+      "formatos": ["A4", "A3", "A3+", "R44"],
+      "fonte": "https://www.hahnemuehle.com/en/digital-papers/fineart-collection/matt-fineart-smooth/p/Product/show/8/150.html",
+      "imagem": null
+    },
+    {
+      "id": "museum-etching-350", "grupo": "foscos",
+      "nome": "Hahnemühle Museum Etching", "gramatura": "350 g/m²", "curto": "Museum Etching 350",
+      "composicao": "100% algodão", "acabamento": "Fosco, branco natural, sem branqueadores ópticos",
+      "superficie": "Fosca, com textura fina de papel de gravura.",
+      "descricao": "Um papel encorpado, que pode dar presença tátil a imagens com matéria: areia, pele, pedra, água. Também uma possibilidade para ilustrações.",
+      "formatos": ["A3+", "A2"],
+      "fonte": "https://www.hahnemuehle.com/en/digital-papers/fineart-collection/matt-fineart-textured/p/Product/show/9/14.html",
+      "imagem": null
+    },
+    {
+      "id": "bamboo-290", "grupo": "naturais",
+      "nome": "Hahnemühle Bamboo", "gramatura": "290 g/m²", "curto": "Bamboo 290",
+      "composicao": "90% fibras de bambu, 10% algodão", "acabamento": "Fosco, branco natural, sem branqueadores ópticos",
+      "superficie": "Fosca, com textura de feltro suave e leve.",
+      "descricao": "Um branco mais quente, que pode acolher paisagens, tons terrosos e imagens de atmosfera calma.",
+      "formatos": ["A4"],
+      "fonte": "https://www.hahnemuehle.com/en/digital-papers/fineart-collection/natural-line/p/Product/show/202/1036.html",
+      "imagem": null
+    },
+    {
+      "id": "hemp-290", "grupo": "naturais",
+      "nome": "Hahnemühle Hemp", "gramatura": "290 g/m²", "curto": "Hemp 290",
+      "composicao": "60% fibras de cânhamo, 40% algodão", "acabamento": "Fosco, branco, sem branqueadores ópticos",
+      "superficie": "Fosca, com textura de feltro leve.",
+      "descricao": "Uma possibilidade para quem procura um papel de fibra natural com branco mais neutro. A escolha depende da imagem e do resultado desejado.",
+      "formatos": ["A4", "A3", "A2", "R24"],
+      "fonte": "https://www.hahnemuehle.com/en/digital-papers/fineart-collection/natural-line/p/Product/show/202/1022.html",
+      "imagem": null
+    },
+    {
+      "id": "agave-290", "grupo": "naturais",
+      "nome": "Hahnemühle Agave", "gramatura": "290 g/m²", "curto": "Agave 290",
+      "composicao": "70% fibras de agave, 30% algodão", "acabamento": "Fosco, branco, sem branqueadores ópticos",
+      "superficie": "Fosca, com textura rústica e delicadamente definida.",
+      "descricao": "A superfície mais marcada da linha natural. Pode valorizar imagens gráficas, de textura ou de natureza.",
+      "formatos": ["A4", "A3", "A2"],
+      "fonte": "https://www.hahnemuehle.com/en/digital-papers/fineart-collection/natural-line/p/Product/show/202/1025.html",
+      "imagem": null
+    },
+    {
+      "id": "photo-rag-baryta-315", "grupo": "baryta",
+      "nome": "Hahnemühle Photo Rag Baryta", "gramatura": "315 g/m²", "curto": "Photo Rag Baryta 315",
+      "composicao": "100% algodão, revestimento com sulfato de bário", "acabamento": "Brilhante, branco, sem branqueadores ópticos",
+      "superficie": "Brilhante, com textura sutil de papel de fibra.",
+      "descricao": "Pode aprofundar pretos e contraste, com a aparência de um papel fotográfico de fibra. Uma possibilidade para preto e branco e imagens de cor intensa.",
+      "formatos": ["R44"],
+      "fonte": "https://www.hahnemuehle.com/en/digital-papers/protect-authenticate/p/Product/show/189/21.html",
+      "imagem": null
+    },
+    {
+      "id": "photo-rag-metallic-340", "grupo": "baryta",
+      "nome": "Hahnemühle Photo Rag Metallic", "gramatura": "340 g/m²", "curto": "Photo Rag Metallic 340",
+      "composicao": "100% algodão", "acabamento": "Brilhante metálico, branco natural, sem branqueadores ópticos",
+      "superficie": "Brilho metálico prateado, com textura sutil.",
+      "descricao": "Um acabamento de efeito, que pode dar brilho próprio a imagens de metal, água, arquitetura e preto e branco de alto contraste.",
+      "formatos": ["A3"],
+      "fonte": "https://www.hahnemuehle.com/en/digital-papers/fineart-collection/glossy-fineart/p/Product/show/5/996.html",
+      "imagem": null
+    },
+    {
+      "id": "photo-luster-260", "grupo": "fotograficos",
+      "nome": "Hahnemühle Photo Luster", "gramatura": "260 g/m²", "curto": "Photo Luster 260",
+      "composicao": "Papel RC (resin coated)", "acabamento": "Lustre (semibrilho), branco intenso",
+      "superficie": "Lisa, sem textura, com acabamento lustre.",
+      "descricao": "Um papel fotográfico de uso versátil, com cores vivas e boa definição. Uma possibilidade para fotografias de família, viagens e portfólios.",
+      "formatos": ["A2"],
+      "fonte": "https://www.hahnemuehle.com/en/digital-papers/fineart-collection/glossy-fineart/p/Product/show/5/653.html",
+      "imagem": null
+    },
+    {
+      "id": "photo-luster-290", "grupo": "fotograficos",
+      "nome": "Hahnemühle Photo Luster", "gramatura": "290 g/m²", "curto": "Photo Luster 290",
+      "composicao": "Papel RC (resin coated)", "acabamento": "Lustre (semibrilho), branco intenso",
+      "superficie": "Lisa, sem textura, com acabamento lustre.",
+      "descricao": "A versão mais encorpada do Photo Luster, com o mesmo acabamento lustre.",
+      "formatos": ["A3+"],
+      "conferir": "O fabricante lista o Photo Luster 290 g/m² apenas em rolo, e as folhas só em 260 g/m². Conferir na embalagem se o A3+ em estoque é 260 ou 290 g/m².",
+      "fonte": "https://www.hahnemuehle.com/en/digital-papers/fineart-collection/glossy-fineart/p/Product/show/5/653.html",
+      "imagem": null
+    },
+    {
+      "id": "studio-enhanced-210", "grupo": "fotograficos",
+      "nome": "Hahnemühle Studio Enhanced", "gramatura": "210 g/m²", "curto": "Studio Enhanced 210",
+      "composicao": "100% alfa-celulose", "acabamento": "Fosco, branco",
+      "superficie": "Lisa e fosca.",
+      "descricao": "Um papel fosco de estúdio, liso, para fotografias e grandes formatos. Uma possibilidade para impressões de grande escala montadas sobre suporte rígido.",
+      "formatos": ["R44"],
+      "notaFormato": "Rolo de 44″, com cerca de 1,10 m de largura comercial.",
+      "fonte": "https://www.lojabmworks.com.br/hahnemuehle-papel-fine-art/hahnemuehle-studio-studio-enhanced-210-gm2-papel-foto-liso-fosco",
+      "imagem": null
+    }
+  ]
+}

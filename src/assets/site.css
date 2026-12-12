@@ -1,9 +1,6 @@
-/* Casa Carnieri · Alê Carnieri — folha de estilo única
+/* Casa Carnieri · Alê Carnieri · folha de estilo única
    Papel, margem, escala e silêncio. */
 
-@font-face { font-family: "Newsreader"; font-style: normal; font-weight: 300; font-display: swap; src: url("../fonts/newsreader-300.woff2") format("woff2"); }
-@font-face { font-family: "Newsreader"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/newsreader-400.woff2") format("woff2"); }
-@font-face { font-family: "Newsreader"; font-style: italic; font-weight: 400; font-display: swap; src: url("../fonts/newsreader-400-italic.woff2") format("woff2"); }
 @font-face { font-family: "Inter"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/inter-400.woff2") format("woff2"); }
 @font-face { font-family: "Inter"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/inter-500.woff2") format("woff2"); }
 
@@ -15,8 +12,8 @@
   --mineral: #5f5d57;
   --linha: #d8d3c8;
   --verde: #2f3d33;
-  --serif: "Newsreader", "Iowan Old Style", Georgia, serif;
-  --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --sans: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --serif: var(--sans); /* a identidade passou a ser toda sem serifa; o nome da variável ficou por compatibilidade */
   --margem: clamp(20px, 5.2vw, 80px);
   --largura: 1360px;
   --texto: 38rem;
@@ -41,21 +38,21 @@ a:hover { color: var(--verde); }
 .sr { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* ---------- Tipografia ---------- */
-h1, h2, h3, .serif { font-family: var(--serif); font-weight: 300; letter-spacing: -.012em; line-height: 1.08; margin: 0; }
-h1 { font-size: clamp(2.5rem, 6.2vw, 5.4rem); }
-h2 { font-size: clamp(1.9rem, 3.6vw, 3.1rem); }
-h3 { font-size: clamp(1.35rem, 2vw, 1.7rem); font-weight: 400; line-height: 1.2; }
+h1, h2, h3, h4, .serif { font-family: var(--sans); font-weight: 400; letter-spacing: -.02em; line-height: 1.15; margin: 0; }
+h1 { font-size: clamp(2rem, 4.4vw, 3.6rem); letter-spacing: -.03em; line-height: 1.08; }
+h2 { font-size: clamp(1.55rem, 2.7vw, 2.35rem); }
+h3 { font-size: clamp(1.15rem, 1.5vw, 1.35rem); font-weight: 500; letter-spacing: -.01em; line-height: 1.25; }
 p { margin: 0 0 1.05em; }
 .rotulo { font: 500 .72rem/1.4 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--mineral); margin: 0 0 1.2rem; }
-.lead { font: 300 clamp(1.3rem, 2.1vw, 1.75rem)/1.42 var(--serif); color: var(--tinta); }
+.lead { font: 400 clamp(1.08rem, 1.45vw, 1.3rem)/1.55 var(--sans); color: var(--tinta); letter-spacing: -.005em; }
 .prosa { max-width: var(--texto); }
 .prosa p, .prosa li { font-size: 1.05rem; }
-.prosa h2 { margin: 3.2rem 0 1.1rem; font-size: clamp(1.6rem, 2.6vw, 2.2rem); }
+.prosa h2 { margin: 3.2rem 0 1.1rem; font-size: clamp(1.35rem, 2.1vw, 1.75rem); }
 .prosa h3 { margin: 2.4rem 0 .7rem; }
 .prosa ul, .prosa ol { padding-left: 1.2rem; margin: 0 0 1.2em; }
 .prosa li { margin-bottom: .55em; }
 .prosa strong { font-weight: 500; }
-.historia p { font: 400 clamp(1.15rem, 1.6vw, 1.33rem)/1.6 var(--serif); margin: 0 0 .9em; }
+.historia p { font: 400 clamp(1.05rem, 1.35vw, 1.18rem)/1.7 var(--sans); margin: 0 0 .9em; }
 .assina { font: italic 400 1.05rem/1.4 var(--serif); color: var(--mineral); margin-top: 1.8rem; }
 
 /* ---------- Estrutura ---------- */
@@ -82,7 +79,7 @@ p { margin: 0 0 1.05em; }
   .nav { position: fixed; inset: 68px 0 auto 0; background: var(--papel); border-bottom: 1px solid var(--linha); display: none; }
   .nav.aberto { display: block; }
   .nav ul { flex-direction: column; gap: 0; padding: .5rem var(--margem) 1.5rem; }
-  .nav a { display: block; font: 300 1.6rem/1.2 var(--serif); padding: .65rem 0; border: 0; }
+  .nav a { display: block; font: 400 1.6rem/1.2 var(--serif); padding: .65rem 0; border: 0; }
   .sem-js .nav { position: static; display: block; border: 0; }
   .sem-js .menu-btn { display: none; }
   .sem-js .nav ul { flex-direction: row; flex-wrap: wrap; gap: .2rem 1.2rem; padding: 0 0 .8rem; }
@@ -150,11 +147,11 @@ figcaption strong, .legenda strong { font: 400 1.05rem/1.3 var(--serif); color: 
 .nucleo-card { background: var(--papel); padding: 2rem 1.5rem 2.4rem 0; text-decoration: none; display: flex; flex-direction: column; gap: 1rem; }
 @media (min-width: 760px) { .nucleo-card { padding: 2rem 1.6rem 2.4rem; } }
 .nucleo-card .num { font: 400 .8rem/1 var(--sans); letter-spacing: .16em; color: var(--mineral); }
-.nucleo-card h3 { font-weight: 300; }
+.nucleo-card h3 { font-weight: 400; }
 .nucleo-card p { font-size: .92rem; color: var(--tinta-2); margin: 0; }
 .nucleo-card img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
 
-.citacao { font: 300 clamp(1.6rem, 3.4vw, 2.7rem)/1.25 var(--serif); max-width: 22ch; margin: 0; }
+.citacao { font: 400 clamp(1.4rem, 2.6vw, 2.1rem)/1.3 var(--serif); max-width: 22ch; margin: 0; }
 .citacao--centro { margin-inline: auto; text-align: center; }
 
 /* ---------- Obras ---------- */
@@ -210,7 +207,7 @@ figcaption strong, .legenda strong { font: 400 1.05rem/1.3 var(--serif); color: 
 .vizinhas a { text-decoration: none; }
 .vizinhas .dir { text-align: right; }
 .vizinhas span { display: block; font: 500 .7rem/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--mineral); margin-bottom: .6rem; }
-.vizinhas strong { font: 300 clamp(1.2rem, 2vw, 1.6rem)/1.2 var(--serif); }
+.vizinhas strong { font: 400 clamp(1.2rem, 2vw, 1.6rem)/1.2 var(--serif); }
 
 .relacionadas { display: grid; gap: 2.4rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); align-items: end; }
 .relacionadas a { text-decoration: none; }
@@ -245,7 +242,7 @@ fieldset.campo { border: 0; padding: 0; margin: 0; }
 .opcoes input { accent-color: var(--verde); width: 1rem; height: 1rem; }
 .nota { font-size: .86rem; color: var(--mineral); max-width: 40rem; }
 .contatos dt { font: 500 .72rem/1.4 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--mineral); margin-top: 1.6rem; }
-.contatos dd { margin: .3rem 0 0; font: 300 1.4rem/1.3 var(--serif); }
+.contatos dd { margin: .3rem 0 0; font: 400 1.4rem/1.3 var(--serif); }
 .contatos dd a { text-decoration: none; border-bottom: 1px solid var(--linha); }
 
 /* ---------- Rodapé ---------- */
@@ -325,7 +322,7 @@ fieldset.campo { border: 0; padding: 0; margin: 0; }
 .caminho__img { aspect-ratio: 4 / 5; overflow: hidden; background: var(--papel-2); margin-bottom: 1.4rem; }
 .caminho__img picture, .caminho__img img { width: 100%; height: 100%; object-fit: cover; }
 .caminho .num, .guia-card .num { font: 500 .7rem/1.4 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--mineral); }
-.caminho h3 { font-size: clamp(1.7rem, 2.6vw, 2.3rem); font-weight: 300; margin: .5rem 0 .7rem; }
+.caminho h3 { font-size: clamp(1.35rem, 2vw, 1.75rem); font-weight: 400; margin: .5rem 0 .7rem; }
 .caminho p { color: var(--tinta-2); max-width: 34ch; }
 .caminho .link-seta { margin-top: auto; align-self: flex-start; }
 .caminho:hover h3 { color: var(--verde); }
@@ -359,25 +356,13 @@ fieldset.campo { border: 0; padding: 0; margin: 0; }
 
 .passos { counter-reset: passo; }
 .passos li { counter-increment: passo; position: relative; padding: 1.5rem 0 1.5rem 3.6rem; border-top: 1px solid var(--linha); }
-.passos li::before { content: counter(passo, decimal-leading-zero); position: absolute; left: 0; top: 1.55rem; font: 300 1.5rem/1 var(--serif); color: var(--mineral); }
+.passos li::before { content: counter(passo, decimal-leading-zero); position: absolute; left: 0; top: 1.55rem; font: 400 1.5rem/1 var(--serif); color: var(--mineral); }
 .passos h3 { font-size: 1.35rem; margin-bottom: .45rem; }
 .passos p { margin: 0; color: var(--tinta-2); }
 
 .lista-check li { position: relative; padding: .55rem 0 .55rem 1.8rem; border-top: 1px solid var(--linha); }
 .lista-check li::before { content: ""; position: absolute; left: .1rem; top: 1.15rem; width: .7rem; height: 1px; background: var(--tinta); }
 
-.papeis { display: grid; gap: 2rem clamp(1.2rem, 2.5vw, 2rem); margin-top: clamp(2.5rem, 5vw, 4rem); }
-@media (min-width: 700px) { .papeis { grid-template-columns: 1fr 1fr; } }
-@media (min-width: 1100px) { .papeis { grid-template-columns: repeat(4, 1fr); } }
-.papel__amostra { display: block; aspect-ratio: 4 / 3; margin-bottom: 1.2rem; background-color: #f3efe6; box-shadow: 0 18px 30px -18px rgba(0,0,0,.6), inset 0 0 0 1px rgba(0,0,0,.04); }
-.papel--liso .papel__amostra { background-image: linear-gradient(135deg, rgba(255,255,255,.55), rgba(0,0,0,.05)); }
-.papel--textura .papel__amostra { background-color: #f1ebdf; background-image: radial-gradient(rgba(0,0,0,.07) 1px, transparent 1.4px), radial-gradient(rgba(255,255,255,.7) 1px, transparent 1.6px), linear-gradient(135deg, rgba(255,255,255,.4), rgba(0,0,0,.06)); background-size: 5px 5px, 7px 7px, 100% 100%; background-position: 0 0, 2px 3px, 0 0; }
-.papel--acetinado .papel__amostra { background-color: #f6f4ef; background-image: linear-gradient(115deg, rgba(255,255,255,0) 30%, rgba(255,255,255,.75) 48%, rgba(255,255,255,0) 62%), linear-gradient(135deg, rgba(0,0,0,0), rgba(0,0,0,.06)); }
-.papel--fosco .papel__amostra { background-color: #f4f3ef; background-image: linear-gradient(160deg, rgba(0,0,0,.03), rgba(0,0,0,.08)); }
-.papel h3 { font-size: 1.3rem; margin-bottom: .8rem; }
-.papel dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: .35rem .9rem; font-size: .88rem; }
-.papel dt { color: #8f8a80; }
-.papel dd { margin: 0; color: #d9d4c9; }
 
 .chamada { text-align: center; }
 .chamada h2 { max-width: 18ch; margin: 0 auto 1.2rem; }
@@ -442,3 +427,37 @@ fieldset.campo { border: 0; padding: 0; margin: 0; }
 .sim__painel .acoes { margin-top: 1.2rem; }
 .sim__painel .acoes .btn { flex: 1 1 auto; justify-content: center; }
 [hidden] { display: none !important; }
+
+/* ---------- Papéis do laboratório (cards; imagem real ou card tipográfico, nunca textura simulada) ---------- */
+.papel-grupo { margin-top: clamp(3rem, 6vw, 4.5rem); }
+.papel-grupo__cab { display: grid; gap: .4rem 2rem; border-top: 1px solid var(--tinta); padding-top: 1.1rem; margin-bottom: 1.6rem; }
+@media (min-width: 900px) { .papel-grupo__cab { grid-template-columns: 1fr 2fr; align-items: baseline; } }
+.papel-grupo__cab h3 { font-size: 1.15rem; }
+.papel-grupo__cab p { margin: 0; color: var(--mineral); font-size: .95rem; }
+.papel-cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.6rem clamp(1rem, 2vw, 1.6rem); }
+@media (min-width: 700px) { .papel-cards { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1100px) { .papel-cards { grid-template-columns: repeat(4, 1fr); } }
+.papel-card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--linha); }
+.papel-card picture img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.papel-card__tipo { aspect-ratio: 16 / 9; display: flex; flex-direction: column; justify-content: flex-end; gap: .2rem; padding: 1.2rem 1.2rem 1.1rem; background: var(--papel-2); border-bottom: 1px solid var(--linha); }
+.papel-card__marca { font: 500 .66rem/1.3 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--mineral); margin-bottom: auto; }
+.papel-card__nome { font: 400 clamp(1.35rem, 2vw, 1.6rem)/1.1 var(--sans); letter-spacing: -.02em; color: var(--tinta); }
+.papel-card__g { display: block; font: 400 .95rem/1.4 var(--sans); letter-spacing: 0; color: var(--tinta-2); margin-top: .25rem; }
+.papel-card__nome { margin: 0; }
+.papel-card__acab { font: 500 .7rem/1.3 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--mineral); margin-top: .5rem; }
+.papel-card__txt { padding: 1.1rem 1.2rem 1.3rem; display: flex; flex-direction: column; gap: .6rem; flex: 1; }
+.papel-card__txt h4 { font-size: 1.02rem; font-weight: 500; letter-spacing: -.01em; }
+.papel-card__txt h4 span { color: var(--mineral); font-weight: 400; white-space: nowrap; }
+.papel-card__txt p { margin: 0; font-size: .9rem; color: var(--tinta-2); }
+.papel-card__meta { font-size: .8rem !important; color: var(--mineral) !important; }
+.papel-card__txt .link-seta { margin-top: auto; align-self: flex-start; padding-top: .4rem; }
+.papel-card__fmts { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .35rem; }
+.papel-card__fmts li { font: 500 .74rem/1 var(--sans); padding: .42rem .55rem; border: 1px solid var(--linha); color: var(--tinta); margin: 0; }
+.papel-card__fmts--grande { margin: 0 0 1.2rem; }
+.papel-card__fmts--grande li { font-size: .85rem; padding: .55rem .7rem; }
+.faixa-clara { background: #fff; border-block: 1px solid var(--linha); }
+.formatos-lista { display: grid; grid-template-columns: auto 1fr; gap: .5rem 1.4rem; margin: 0 0 1.6rem; padding: 0; }
+.formatos-lista dt { font-weight: 500; }
+.formatos-lista dd { margin: 0; color: var(--tinta-2); }
+.passos--curtos { margin-top: 1.6rem; }
+.passos li::before { font: 400 1.1rem/1 var(--sans); }

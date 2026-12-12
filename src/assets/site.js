@@ -96,6 +96,27 @@
     });
   });
 
+  // Orçamento de impressão: compõe a mensagem e abre o WhatsApp (nada é enviado a este site)
+  var orc = document.getElementById("orcamento");
+  if (orc) {
+    orc.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var v = function (n) { var el = orc.elements[n]; return el ? String(el.value || "").trim() : ""; };
+      var linhas = [
+        "Olá, Alê. Gostaria de um orçamento de impressão.",
+        "O que: " + v("oque"),
+        "Tamanho: " + v("tamanho"),
+        "Quantidade: " + (v("quantidade") || "1"),
+        "Papel: " + v("papel"),
+        "Acabamento: " + ((orc.querySelector('input[name="acabamento"]:checked') || {}).value || ""),
+        v("prazo") ? "Prazo desejado: " + v("prazo") : ""
+      ].filter(Boolean);
+      var url = orc.getAttribute("data-wa") + "?text=" + encodeURIComponent(linhas.join("\n"));
+      var w = window.open(url, "_blank", "noopener");
+      if (!w) location.href = url;
+    });
+  }
+
   // Formulário de consulta: identifica a obra e compõe o e-mail
   var form = document.getElementById("consulta");
   if (form) {
@@ -115,7 +136,7 @@
       var assunto = obraTxt ? "Consulta sobre a obra " + obraTxt : (perfil === "impressao" ? "Impressão Fine Art: meu trabalho" : perfil && perfil !== "colecionador" && perfil !== "outro" ? "Projeto: " + rotulos[perfil] : "Contato pelo site");
       var corpo = [
         form.mensagem.value.trim(), "",
-        "—",
+        "--",
         "Nome: " + form.nome.value.trim(),
         perfil ? "Perfil: " + rotulos[perfil] : "",
         obraTxt ? "Obra: " + obraTxt + (o.getAttribute("data-url") ? " · " + o.getAttribute("data-url") : "") : "",

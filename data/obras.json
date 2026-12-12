@@ -109,7 +109,7 @@
       {
         "nome": "Grande formato",
         "formato": "82 × 142 cm",
-        "papel": "Canson Infinity Studio Enhanced 210 g/m²",
+        "papel": "Hahnemühle Studio Enhanced 210 g/m²",
         "processo": "Impressão Fine Art pigmentada",
         "impressora": null,
         "montagem": "Impressão aplicada sobre foamboard acid-free, com reforço estrutural posterior em dupla camada, sem passe-partout",
@@ -131,7 +131,8 @@
         "processo": "Impressão Fine Art pigmentada",
         "impressora": "Canon imagePROGRAF PRO-1100",
         "montagem": "Passe-partout sobre suporte acid-free",
-        "acabamento": "Moldura com vidro antirreflexo importado"
+        "acabamento": "Moldura com vidro antirreflexo importado",
+        "revisarPapel": "Ficha antiga cita Canson; o laboratório não usa mais Canson. Confirmar o papel efetivamente usado nesta edição."
       }
     ]
   },
@@ -245,7 +246,8 @@
         "processo": "Impressão Fine Art pigmentada",
         "impressora": "Canon imagePROGRAF PRO-1100",
         "montagem": "Passe-partout sobre suporte acid-free",
-        "acabamento": "Moldura com vidro antirreflexo importado"
+        "acabamento": "Moldura com vidro antirreflexo importado",
+        "revisarPapel": "Ficha antiga cita Canson; o laboratório não usa mais Canson. Confirmar o papel efetivamente usado nesta edição."
       }
     ]
   },
@@ -428,7 +430,8 @@
         "processo": "Impressão Fine Art pigmentada",
         "impressora": "Canon imagePROGRAF PRO-1100",
         "montagem": "Passe-partout preto sobre suporte acid-free",
-        "acabamento": "Moldura com vidro antirreflexo importado"
+        "acabamento": "Moldura com vidro antirreflexo importado",
+        "revisarPapel": "Ficha antiga cita Canson; o laboratório não usa mais Canson. Confirmar o papel efetivamente usado nesta edição."
       }
     ]
   },
@@ -491,7 +494,7 @@
       {
         "nome": "Formato único",
         "formato": "70 × 100 cm",
-        "papel": "Canson Infinity Studio Enhanced 210 g/m²",
+        "papel": "Hahnemühle Studio Enhanced 210 g/m²",
         "processo": "Impressão Fine Art pigmentada em preto e branco",
         "impressora": "Canon imagePROGRAF PRO-4600",
         "montagem": "Impressão aplicada sobre foamboard acid-free, com reforço estrutural posterior em dupla camada, sem passe-partout",
@@ -537,7 +540,8 @@
         "processo": "Impressão Fine Art pigmentada em preto e branco",
         "impressora": "Canon imagePROGRAF PRO-4600",
         "montagem": "Impressão aplicada sobre foamboard acid-free, com reforço estrutural posterior em dupla camada, sem passe-partout",
-        "acabamento": "Moldura com vidro antirreflexo importado"
+        "acabamento": "Moldura com vidro antirreflexo importado",
+        "revisarPapel": "Ficha antiga cita Canson; o laboratório não usa mais Canson. Confirmar o papel efetivamente usado nesta edição."
       }
     ]
   },

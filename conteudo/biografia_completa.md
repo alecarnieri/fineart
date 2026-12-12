@@ -18,7 +18,7 @@ Alê é kitesurfista. Quem passa horas lendo o vento sobre a água aprende a rec
 
 ## Do clique à impressão
 
-Na Casa Carnieri, em Curitiba, a fotografia é acompanhada do clique à impressão: seleção, tratamento, escolha do papel, provas, impressão e acabamento. Nada do que define a obra é terceirizado. Uma imagem impressa com pigmento sobre papel de algodão não é a versão grande de um arquivo; é outro objeto, com peso, textura e duração próprios. É nesse objeto que a fotografia deixa de ser arquivo e volta a ocupar espaço no mundo.
+Na Casa Carnieri, em Curitiba, a fotografia é acompanhada do clique à impressão: seleção, tratamento, escolha do papel, provas, impressão e acabamento. As escolhas de papel, impressão e acabamento são acompanhadas por ele. Uma imagem impressa com pigmento sobre papel de algodão não é a versão grande de um arquivo; é outro objeto, com peso, textura e duração próprios. É nesse objeto que a fotografia deixa de ser arquivo e volta a ocupar espaço no mundo.
 
 Em 2024, fotografias de Alê, entre elas *A Cidade Suspensa*, *The Quiet Walk* e *Guerreiros da Água*, integraram a Bienal de Arte de Brasília.
 

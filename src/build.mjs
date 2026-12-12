@@ -51,6 +51,8 @@ const L = (rota) => {
   return pre() + r || "./";
 };
 const A = (arquivo) => pre() + arquivo;
+/** links "/rota/#ancora" vindos do markdown viram relativos (funcionam também na versão local) */
+const rel = (html) => html.replace(/href="\/([^"#]*)(#[^"]*)?"/g, (m, r, h) => `href="${L(r)}${h || ""}"`);
 const abs = (rota) => `${BASE}/${rota.replace(/^\//, "")}`;
 const EXT = 'target="_blank" rel="noopener noreferrer"';
 
@@ -134,7 +136,6 @@ ${indexar ? `<link rel="canonical" href="${abs(rota)}">` : '<meta name="robots" 
 <link rel="icon" href="${A("favicon.svg")}" type="image/svg+xml">
 <link rel="icon" href="${A("favicon-32.png")}" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="${A("apple-touch-icon.png")}">
-<link rel="preload" href="${A("fonts/newsreader-300.woff2")}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${A("fonts/inter-400.woff2")}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${A("assets/site.css")}">
 ${ld}
@@ -327,7 +328,7 @@ function home() {
   <div class="atelie-cab"><p class="rotulo">Casa Carnieri</p><h2 id="t-caminhos">Três maneiras de trabalhar com a Casa</h2></div>
   <div class="caminhos">
     <a class="caminho revela" href="${L("arte-para-projetos/")}"><div class="caminho__img" data-paralaxe="0.08">${imagem("parede-dono-2", { alt: "", sizes: "(min-width: 900px) 32vw, 92vw" })}</div><span class="num">Arquitetura, interiores e hotelaria</span><h3>Para projetos</h3><p>Curadoria, simulação no ambiente e ficha técnica para o memorial. Parcerias com arquitetos, construtoras, hotéis e pousadas.</p><span class="link-seta">Conhecer a parceria</span></a>
-    <a class="caminho revela" href="${L("impressao-fine-art-curitiba/")}"><div class="caminho__img" data-paralaxe="0.08">${imagem("casa-pro4600", { alt: "", sizes: "(min-width: 900px) 32vw, 92vw" })}</div><span class="num">Fotógrafos, ilustradores e artistas</span><h3>Imprima na Casa</h3><p>Impressão Fine Art em papel de algodão Hahnemühle e Canson, com prova de cor, feita por um fotógrafo.</p><span class="link-seta">Imprimir meu trabalho</span></a>
+    <a class="caminho revela" href="${L("impressao-fine-art-curitiba/")}"><div class="caminho__img" data-paralaxe="0.08">${imagem("casa-pro4600", { alt: "", sizes: "(min-width: 900px) 32vw, 92vw" })}</div><span class="num">Fotógrafos, ilustradores e artistas</span><h3>Imprima na Casa</h3><p>Impressão de fotografias, ilustrações e projetos em papéis Hahnemühle, com orientação de Alê Carnieri do arquivo à impressão.</p><span class="link-seta">Imprimir meu trabalho</span></a>
     <a class="caminho revela" href="${L("simulador/")}"><div class="caminho__img" data-paralaxe="0.08">${imagem("parede-canto", { alt: "", sizes: "(min-width: 900px) 32vw, 92vw" })}</div><span class="num">Simulador</span><h3>Na sua parede</h3><p>Envie a foto do ambiente, marque uma medida e veja a obra em escala, com moldura e passe-partout.</p><span class="link-seta">Abrir o simulador</span></a>
   </div>
   <p class="nota" style="margin-top:2.5rem">Para colecionadores: <a href="${L("colecionadores-e-projetos/")}">procedência, história e presença</a> · <a href="${L("como-adquirir/")}">como adquirir</a>.</p>
@@ -534,12 +535,12 @@ function paginaArtista() {
 function paginaImpressao() {
   ROTA_ATUAL = "impressao-fine-art/";
   const sec = txt("impressao_fine_art.md").split(/^## /m).slice(1);
-  const bloco = (s) => `<h2>${inline(s.split("\n")[0])}</h2>\n${md(s.split("\n").slice(1).join("\n"))}`;
+  const bloco = (s) => `<h2>${inline(s.split("\n")[0])}</h2>\n${rel(md(s.split("\n").slice(1).join("\n")))}`;
   const pele = porSlug["pele-da-terra"];
   return pagina({
     rota: "impressao-fine-art/",
     titulo: "A Casa Carnieri, ateliê de impressão Fine Art",
-    descricao: "A Casa Carnieri, em Curitiba: impressoras Canon imagePROGRAF PRO-4600 e PRO-1100, tintas pigmentadas, papéis Hahnemühle e Canson, provas de cor e obras emolduradas pelo próprio autor.",
+    descricao: "A Casa Carnieri, em Curitiba: impressoras Canon imagePROGRAF PRO-4600 e PRO-1100, tintas pigmentadas, papéis Hahnemühle, provas de cor e obras emolduradas pelo próprio autor.",
     og: "o-olho-da-duna",
     corpo: `
 <div class="conteudo">
@@ -553,7 +554,7 @@ function paginaImpressao() {
 <figure class="casa-larga" data-paralaxe="0.07">${imagem(casa.sala.img, { alt: casa.sala.alt, sizes: "(min-width: 1440px) 1360px, 100vw", carregar: "eager", prioridade: "high" })}<figcaption class="conteudo">${esc(casa.sala.legenda)}</figcaption></figure>
 <section class="conteudo bloco--curto" aria-labelledby="t-bureau">
   <div class="duas"><div><p class="rotulo">O bureau</p><h2 id="t-bureau">Duas impressoras, um só critério</h2></div>
-  <p class="lead">Toda obra é impressa aqui, com tintas pigmentadas Canon LUCIA PRO II e papéis de algodão e de conservação. Nada do que define a obra é terceirizado.</p></div>
+  <p class="lead">As obras do acervo são impressas aqui, com tintas pigmentadas Canon LUCIA PRO II e papéis Hahnemühle. As escolhas de papel, impressão e acabamento são acompanhadas por Alê Carnieri.</p></div>
   <div class="bureau">
     ${casa.impressoras.map((m) => `<figure class="revela">${imagem(m.img, { alt: m.alt, sizes: "(min-width: 900px) 44vw, 92vw" })}<figcaption><strong>${esc(m.nome)}</strong>${esc(m.texto)}</figcaption></figure>`).join("")}
   </div>
@@ -763,14 +764,10 @@ if (!LOCAL) {
 // ativos
 for (const f of ["site.css", "site.js", "simulador.js"]) copiar(path.join(RAIZ, "src/assets", f), path.join(SAIDA, "assets", f));
 const FONTES = {
-  "newsreader-300": "@fontsource/newsreader/files/newsreader-latin-300-normal.woff2",
-  "newsreader-400": "@fontsource/newsreader/files/newsreader-latin-400-normal.woff2",
-  "newsreader-400-italic": "@fontsource/newsreader/files/newsreader-latin-400-italic.woff2",
   "inter-400": "@fontsource/inter/files/inter-latin-400-normal.woff2",
   "inter-500": "@fontsource/inter/files/inter-latin-500-normal.woff2",
 };
 for (const [n, f] of Object.entries(FONTES)) copiar(path.join(RAIZ, "node_modules", f), path.join(SAIDA, "fonts", `${n}.woff2`));
-copiar(path.join(RAIZ, "node_modules/@fontsource/newsreader/LICENSE"), path.join(SAIDA, "fonts/LICENCA-Newsreader-OFL.txt"));
 copiar(path.join(RAIZ, "node_modules/@fontsource/inter/LICENSE"), path.join(SAIDA, "fonts/LICENCA-Inter-OFL.txt"));
 for (const f of fs.readdirSync(path.join(IMG, "web"))) copiar(path.join(IMG, "web", f), path.join(SAIDA, "img", f));
 for (const f of fs.readdirSync(path.join(IMG, "og"))) copiar(path.join(IMG, "og", f), path.join(SAIDA, "og", f));
