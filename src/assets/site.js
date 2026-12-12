@@ -17,14 +17,45 @@
     });
   }
 
-  // Fio sob o cabeçalho ao rolar
-  var topo = document.querySelector(".topo");
-  var marcaRolagem = function () { if (topo) topo.classList.toggle("rolou", window.scrollY > 8); };
+  var calmo = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Cabeçalho: fio ao rolar; recolhe ao descer e volta ao subir
+  var topo = document.querySelector(".topo"), ultimoY = window.scrollY;
+  var marcaRolagem = function () {
+    if (!topo) return;
+    var y = window.scrollY;
+    topo.classList.toggle("rolou", y > 8);
+    if (!(nav && nav.classList.contains("aberto"))) topo.classList.toggle("recolhido", y > 320 && y > ultimoY + 4);
+    if (y < ultimoY - 4 || y < 320) topo.classList.remove("recolhido");
+    ultimoY = y;
+  };
   window.addEventListener("scroll", marcaRolagem, { passive: true }); marcaRolagem();
+
+  // Paralaxe: a imagem anda mais devagar que a página, dentro da própria moldura.
+  // Só em fotografias de ambiente e de abertura; as obras do acervo nunca são cortadas.
+  var camadas = [].slice.call(document.querySelectorAll("[data-paralaxe]")).map(function (el) {
+    return { el: el, img: el.querySelector("img"), f: parseFloat(el.getAttribute("data-paralaxe")) || 0.06 };
+  }).filter(function (c) { return c.img; });
+  if (camadas.length && !calmo) {
+    camadas.forEach(function (c) { c.el.classList.add("px"); c.img.style.transform = "scale(" + (1 + c.f * 2.4).toFixed(3) + ")"; });
+    var pedido = false;
+    var paralaxe = function () {
+      pedido = false;
+      var vh = window.innerHeight;
+      camadas.forEach(function (c) {
+        var r = c.el.getBoundingClientRect();
+        if (r.bottom < -50 || r.top > vh + 50) return;
+        var p = (r.top + r.height / 2 - vh / 2) / (vh / 2 + r.height / 2); // -1 (saindo por cima) a 1 (entrando por baixo)
+        c.img.style.transform = "translate3d(0," + (p * c.f * r.height).toFixed(1) + "px,0) scale(" + (1 + c.f * 2.4).toFixed(3) + ")";
+      });
+    };
+    var pedir = function () { if (!pedido) { pedido = true; requestAnimationFrame(paralaxe); } };
+    window.addEventListener("scroll", pedir, { passive: true }); window.addEventListener("resize", pedir); paralaxe();
+  }
 
   // Revelação progressiva, discreta
   var revs = document.querySelectorAll(".revela");
-  if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  if ("IntersectionObserver" in window && !calmo) {
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("visivel"); io.unobserve(e.target); } });
     }, { rootMargin: "0px 0px -8% 0px" });
@@ -80,8 +111,8 @@
       e.preventDefault();
       var o = form.obra.selectedOptions[0], obraTxt = o && o.value ? o.textContent.trim() : "";
       var perfil = (form.querySelector('input[name="perfil"]:checked') || {}).value || "";
-      var rotulos = { colecionador: "Colecionador(a)", arquitetura: "Arquitetura ou design de interiores", projeto: "Projeto corporativo ou especial", outro: "Outro" };
-      var assunto = obraTxt ? "Consulta sobre a obra " + obraTxt : (perfil === "arquitetura" || perfil === "projeto" ? "Projeto: " + rotulos[perfil] : "Contato pelo site");
+      var rotulos = { colecionador: "Colecionador(a)", arquitetura: "Arquitetura ou design de interiores", hotelaria: "Hotel, pousada ou restaurante", construtora: "Construtora ou incorporadora", impressao: "Artista: impressão Fine Art do meu trabalho", projeto: "Projeto corporativo ou especial", outro: "Outro" };
+      var assunto = obraTxt ? "Consulta sobre a obra " + obraTxt : (perfil === "impressao" ? "Impressão Fine Art: meu trabalho" : perfil && perfil !== "colecionador" && perfil !== "outro" ? "Projeto: " + rotulos[perfil] : "Contato pelo site");
       var corpo = [
         form.mensagem.value.trim(), "",
         "—",

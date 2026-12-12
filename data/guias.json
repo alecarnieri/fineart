@@ -1,0 +1,36 @@
+[
+  {
+    "slug": "tamanho-de-quadro-para-parede",
+    "titulo": "Qual o tamanho certo de quadro para cada parede",
+    "curto": "Tamanho de quadro para cada parede",
+    "publico": "Projetos e casa",
+    "descricao": "Como escolher o tamanho de um quadro ou fotografia para sala, quarto, aparador ou parede livre: regra dos dois terços, altura de 145 a 155 cm e distância de leitura.",
+    "img": "parede-dono-2"
+  },
+  {
+    "slug": "o-que-e-impressao-fine-art",
+    "titulo": "O que é impressão Fine Art e como reconhecer uma de verdade",
+    "curto": "O que é impressão Fine Art",
+    "publico": "Colecionadores e artistas",
+    "descricao": "Impressão Fine Art (giclée): tinta pigmentada, papel de algodão Hahnemühle e Canson, prova de cor e montagem de conservação. Cinco perguntas para reconhecer uma impressão de verdade.",
+    "img": "casa-pro4600",
+    "seo": "O que é impressão Fine Art e como reconhecer"
+  },
+  {
+    "slug": "fotografia-para-hoteis-e-pousadas",
+    "titulo": "Fotografia para hotéis e pousadas: como especificar arte que dura",
+    "curto": "Fotografia para hotéis e pousadas",
+    "publico": "Hotelaria e arquitetura",
+    "descricao": "Como escolher e especificar fotografia Fine Art para hotéis, pousadas e restaurantes: escalas do lobby ao quarto, memorial descritivo, durabilidade e cronograma.",
+    "img": "parede-guerreiros-taca",
+    "seo": "Fotografia Fine Art para hotéis e pousadas"
+  },
+  {
+    "slug": "como-preparar-arquivo-para-impressao-fine-art",
+    "titulo": "Como preparar o seu arquivo para impressão Fine Art",
+    "curto": "Preparar o arquivo para impressão",
+    "publico": "Fotógrafos e artistas",
+    "descricao": "Formato, perfil de cor, resolução, margens e nitidez: como preparar fotografias e ilustrações para impressão Fine Art em papel de algodão.",
+    "img": "casa-pro1100"
+  }
+]

@@ -28,7 +28,10 @@ Publicação inicial: dezembro de 2026.
 
 ## Conteúdo publicado
 
-- Páginas: início, obras, 19 páginas de obra, o artista, impressão Fine Art, colecionadores e projetos, como adquirir, contato, privacidade e 404.
+- Páginas: início, obras, 19 páginas de obra, para projetos (arquitetura, interiores e hotelaria), impressão Fine Art para artistas, simulador, a Casa (impressão Fine Art), o artista, colecionadores e projetos, como adquirir, contato, guias (índice e 4 guias), privacidade e 404.
+- Simulador: o visitante escolhe obra, formato, moldura e passe-partout, usa um ambiente desenhado ou a foto da própria parede (calibrada por uma régua), baixa a simulação e envia pelo WhatsApp. A foto é processada no navegador e não é enviada a nenhum servidor.
+- Movimento: paralaxe discreta nas fotografias de ambiente e de abertura (as obras nunca são cortadas), cabeçalho que recolhe ao descer, entradas suaves. Tudo desativado quando o sistema pede menos movimento.
+- SEO: dados estruturados (LocalBusiness, Service, FAQPage, Article, BreadcrumbList, VisualArtwork, WebApplication), sitemap com todas as rotas, títulos e descrições por página e imagens de compartilhamento próprias.
 - Obras publicadas (19), em ordem curatorial: O Dono do Silêncio (abertura), Pele da Terra, O Olho da Duna, O Vento Tem Rosto, Viver é Navegar, A Linha de Piriquara, O Ofício das Águas, O Céu do Café, Antes de Nós, Guerreiros da Água, Ofício, A Lamparina, A Cidade Suspensa, The Quiet Walk, Make Art, Not Euros, A Taça, Entre a Tormenta e a Luz, O Trabocco e Antes que o Dia Comece (encerramento).
 - Quatro núcleos: O Desenho do Vento, Quem Conhece o Caminho, Cidades em Camadas e O Que Permanece.
 - Fotografias da Casa Carnieri (sala, impressoras Canon imagePROGRAF PRO-4600 e PRO-1100, obras emolduradas) na página de impressão, na home, em Colecionadores e projetos e na página de cada obra fotografada na parede. Provas de clientes que aparecem na mesa de trabalho foram desfocadas ou recortadas.
@@ -54,7 +57,7 @@ Publicação inicial: dezembro de 2026.
 | Instalação limpa a partir de um clone do repositório + build | ok |
 | Larguras 320, 375, 390, 430, 768, 1024, 1440 e 1920 px em 11 páginas | sem rolagem horizontal nem elementos cortados |
 | Menu móvel: abre, fecha, Esc, foco, rolagem própria | ok |
-| Produção: 27 rotas públicas | 200 |
+| Produção: rotas públicas (todas as do sitemap) | 200 |
 | Produção: rota inexistente e arquivos de fonte (`/data`, `/src`, `/package.json`…) | 404 |
 | Produção: sitemap, robots, PDF, Open Graph, fontes, AVIF | ok |
 | Headers: CSP, HSTS, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy | presentes |
@@ -80,4 +83,5 @@ Publicação inicial: dezembro de 2026.
 | `8e97234` | verificação do deploy contínuo a partir do GitHub |
 | `3c196ae` | acervo completo: 17 obras em quatro núcleos; catálogo com 40 páginas |
 | `1ea6f9d` | O Trabocco e A Lamparina, com fichas provisórias; catálogo com 42 páginas |
-| (este) | a Casa Carnieri: ateliê, impressoras e obras emolduradas no site e no catálogo (44 páginas) |
+| `f66b67f` | a Casa Carnieri: ateliê, impressoras e obras emolduradas no site e no catálogo (44 páginas) |
+| (este) | parcerias para projetos, impressão para artistas, simulador de parede, guias, paralaxe e SEO estruturado |

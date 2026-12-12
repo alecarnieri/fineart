@@ -6,6 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { md, secoes, esc, inline } from "./md.mjs";
+import { criarPaginas } from "./paginas-novas.mjs";
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const LOCAL = process.argv.includes("--local");
@@ -89,19 +90,20 @@ const maior = (chave) => { const ws = manifesto[chave].web; return A(`img/${chav
 // ---------- moldura das páginas ----------
 const NAV = [
   ["obras/", "Obras"],
+  ["arte-para-projetos/", "Para projetos"],
+  ["impressao-fine-art-curitiba/", "Imprima na Casa"],
+  ["simulador/", "Na sua parede"],
+  ["impressao-fine-art/", "A Casa"],
   ["artista/", "O artista"],
-  ["impressao-fine-art/", "Impressão Fine Art"],
-  ["colecionadores-e-projetos/", "Colecionadores e projetos"],
-  ["como-adquirir/", "Como adquirir"],
   ["contato/", "Contato"],
 ];
 const pessoa = { "@type": "Person", name: "Alê Carnieri", alternateName: site.nomeCompleto, jobTitle: "Fotógrafo", url: abs(""), sameAs: [C.instagram], address: { "@type": "PostalAddress", addressLocality: "Curitiba", addressRegion: "PR", addressCountry: "BR" } };
 
-function pagina({ rota, titulo, descricao, og = "o-dono-do-silencio", corpo, jsonld = [], tipoOg = "website", indexar = true }) {
+function pagina({ rota, titulo, descricao, og = "o-dono-do-silencio", corpo, jsonld = [], tipoOg = "website", indexar = true, scripts = [] }) {
   ROTA_ATUAL = rota.endsWith(".html") ? "" : rota;
   const tituloCompleto = rota === "" ? `${site.nome} · Fotografia Fine Art · Casa Carnieri` : `${titulo} · ${site.nome}`;
   const ld = jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join("\n");
-  const atual = (r) => (rota === r || (r === "obras/" && rota.startsWith("obras/")) ? ' aria-current="page"' : "");
+  const atual = (r) => (rota === r || (r !== "" && rota.startsWith(r) && ["obras/"].includes(r)) ? ' aria-current="page"' : "");
   const ogImg = abs(`og/${og}.jpg`);
   return `<!doctype html>
 <html lang="pt-BR" class="sem-js">
@@ -122,7 +124,7 @@ ${indexar ? `<link rel="canonical" href="${abs(rota)}">` : '<meta name="robots" 
 <meta property="og:image" content="${ogImg}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="${esc(titulo)}, fotografia de Alê Carnieri">
+<meta property="og:image:alt" content="${esc(titulo)} · Alê Carnieri, Casa Carnieri">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(titulo)}">
 <meta name="twitter:description" content="${esc(descricao)}">
@@ -154,15 +156,19 @@ ${corpo}
     <div class="rodape__grade">
       <div>
         <p class="serif">Fotografo o que merece permanecer.</p>
-        <p>Fotografia Fine Art impressa por Alê Carnieri na Casa Carnieri, em Curitiba.</p>
+        <p>Fotografia Fine Art e impressão Fine Art em Curitiba. Obras de Alê Carnieri, parcerias com arquitetura e hotelaria, e impressão para fotógrafos e artistas.</p>
       </div>
       <nav aria-label="Rodapé">
         <ul>
           <li><a href="${L("obras/")}">Obras</a></li>
           <li><a href="${L("artista/")}">O artista</a></li>
-          <li><a href="${L("impressao-fine-art/")}">Impressão Fine Art</a></li>
-          <li><a href="${L("colecionadores-e-projetos/")}">Colecionadores e projetos</a></li>
+          <li><a href="${L("arte-para-projetos/")}">Arquitetos, interiores e hotelaria</a></li>
+          <li><a href="${L("impressao-fine-art-curitiba/")}">Impressão Fine Art para artistas</a></li>
+          <li><a href="${L("simulador/")}">Simulador: a obra na sua parede</a></li>
+          <li><a href="${L("impressao-fine-art/")}">A Casa Carnieri</a></li>
+          <li><a href="${L("colecionadores-e-projetos/")}">Colecionadores</a></li>
           <li><a href="${L("como-adquirir/")}">Como adquirir</a></li>
+          <li><a href="${L("guias/")}">Guias</a></li>
           ${TEM_PDF ? `<li>${linkPdf("", "Catálogo em PDF")}</li>` : ""}
         </ul>
       </nav>
@@ -181,7 +187,7 @@ ${corpo}
     </div>
   </div>
 </footer>
-<script src="${A("assets/site.js")}" defer></script>
+<script src="${A("assets/site.js")}" defer></script>${scripts.map((s) => `\n<script src="${A(s)}" defer></script>`).join("")}
 </body>
 </html>
 `;
@@ -233,11 +239,17 @@ function home() {
   return pagina({
     rota: "",
     titulo: "Fotografo o que merece permanecer",
-    descricao: "Fotografias Fine Art de Alê Carnieri: territórios, vento, água e quem conhece o caminho. Impressas pelo próprio autor na Casa Carnieri, em Curitiba.",
-    jsonld: [{ "@context": "https://schema.org", "@type": "WebSite", name: "Alê Carnieri · Casa Carnieri", url: abs(""), inLanguage: "pt-BR", author: pessoa }],
+    descricao: "Fotografias Fine Art de Alê Carnieri, impressas pelo autor na Casa Carnieri, em Curitiba. Obras para colecionadores, arquitetos, interiores e hotelaria, e impressão Fine Art para fotógrafos e artistas.",
+    og: "o-dono-do-silencio",
+    jsonld: [{ "@context": "https://schema.org", "@type": "WebSite", name: "Alê Carnieri · Casa Carnieri", url: abs(""), inLanguage: "pt-BR", author: pessoa },
+      { "@context": "https://schema.org", "@type": "LocalBusiness", "@id": abs("#casa-carnieri"), name: "Casa Carnieri", description: "Ateliê de fotografia e impressão Fine Art de Alê Carnieri, em Curitiba.", url: abs(""), image: abs("og/casa-sala.jpg"), telephone: C.whatsapp, email: C.email, founder: pessoa, sameAs: [C.instagram], address: { "@type": "PostalAddress", addressLocality: "Curitiba", addressRegion: "PR", addressCountry: "BR" }, areaServed: "BR", knowsAbout: ["Fotografia Fine Art", "Impressão Fine Art", "Impressão giclée", "Papel Hahnemühle", "Arte para arquitetura e interiores", "Arte para hotelaria"],
+        hasOfferCatalog: { "@type": "OfferCatalog", name: "Serviços", itemListElement: [
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Fotografias Fine Art de Alê Carnieri", url: abs("obras/") } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Curadoria e fotografia para projetos de arquitetura, interiores e hotelaria", url: abs("arte-para-projetos/") } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Impressão Fine Art para fotógrafos e artistas", url: abs("impressao-fine-art-curitiba/") } }] } }],
     corpo: `
 <section aria-label="Obra de abertura">
-  <div class="abertura">${imagem(abertura.slug, { alt: abertura.alt, carregar: "eager", prioridade: "high", estilo: `object-position:${abertura.foco}` })}</div>
+  <div class="abertura" data-paralaxe="0.06">${imagem(abertura.slug, { alt: abertura.alt, carregar: "eager", prioridade: "high", estilo: `object-position:${abertura.foco}` })}</div>
   <div class="conteudo abertura__leg legenda"><a href="${L(rotaObra(abertura))}">${esc(abertura.titulo)}</a><span>${esc(abertura.local)}</span></div>
 </section>
 
@@ -309,15 +321,14 @@ function home() {
 
 <hr class="fio">
 
-<section class="conteudo bloco" aria-labelledby="t-proj">
-  <div class="duas">
-    <div><p class="rotulo">Colecionadores e projetos</p><h2 id="t-proj">Uma obra, não um quadro para a parede</h2></div>
-    <div class="prosa">
-      <p class="lead">Para colecionadores, arquitetos, designers de interiores, hotéis, restaurantes e espaços corporativos.</p>
-      <p>Orientação de escala, papel, moldura, composição e instalação, conversada caso a caso, sem que a fotografia deixe de ser do autor.</p>
-      <div class="acoes"><a class="btn" href="${L("colecionadores-e-projetos/")}">Solicitar orientação para um projeto</a></div>
-    </div>
+<section class="conteudo bloco" aria-labelledby="t-caminhos">
+  <div class="atelie-cab"><p class="rotulo">Casa Carnieri</p><h2 id="t-caminhos">Três maneiras de trabalhar com a Casa</h2></div>
+  <div class="caminhos">
+    <a class="caminho revela" href="${L("arte-para-projetos/")}"><div class="caminho__img" data-paralaxe="0.08">${imagem("parede-dono-2", { alt: "", sizes: "(min-width: 900px) 32vw, 92vw" })}</div><span class="num">Arquitetura, interiores e hotelaria</span><h3>Para projetos</h3><p>Curadoria, simulação no ambiente e ficha técnica para o memorial. Parcerias com arquitetos, construtoras, hotéis e pousadas.</p><span class="link-seta">Conhecer a parceria</span></a>
+    <a class="caminho revela" href="${L("impressao-fine-art-curitiba/")}"><div class="caminho__img" data-paralaxe="0.08">${imagem("casa-pro4600", { alt: "", sizes: "(min-width: 900px) 32vw, 92vw" })}</div><span class="num">Fotógrafos, ilustradores e artistas</span><h3>Imprima na Casa</h3><p>Impressão Fine Art em papel de algodão Hahnemühle e Canson, com prova de cor, feita por um fotógrafo.</p><span class="link-seta">Imprimir meu trabalho</span></a>
+    <a class="caminho revela" href="${L("simulador/")}"><div class="caminho__img" data-paralaxe="0.08">${imagem("parede-canto", { alt: "", sizes: "(min-width: 900px) 32vw, 92vw" })}</div><span class="num">Simulador</span><h3>Na sua parede</h3><p>Envie a foto do ambiente, marque uma medida e veja a obra em escala, com moldura e passe-partout.</p><span class="link-seta">Abrir o simulador</span></a>
   </div>
+  <p class="nota" style="margin-top:2.5rem">Para colecionadores: <a href="${L("colecionadores-e-projetos/")}">procedência, história e presença</a> · <a href="${L("como-adquirir/")}">como adquirir</a>.</p>
 </section>
 
 <section class="conteudo bloco" aria-label="Encerramento">
@@ -417,7 +428,8 @@ function paginaObra(o, i) {
       <p class="lead" style="margin-top:1.4rem">${esc(o.curatorial)}</p>
       <div class="acoes">
         ${btnWa(MSG.obra(o), "Conversar sobre esta obra", "btn btn--cheio")}
-        <a class="btn" href="${mailObra(o)}">Consultar disponibilidade por e-mail</a>
+        <a class="btn" href="${L("simulador/")}?obra=${o.slug}">Ver na sua parede</a>
+        <a class="link-seta" href="${mailObra(o)}">Consultar por e-mail</a>
       </div>
     </div>
     <aside class="ficha" aria-labelledby="t-ficha">
@@ -524,7 +536,7 @@ function paginaImpressao() {
   const pele = porSlug["pele-da-terra"];
   return pagina({
     rota: "impressao-fine-art/",
-    titulo: "Impressão Fine Art na Casa Carnieri",
+    titulo: "A Casa Carnieri, ateliê de impressão Fine Art",
     descricao: "A Casa Carnieri, em Curitiba: impressoras Canon imagePROGRAF PRO-4600 e PRO-1100, tintas pigmentadas, papéis Hahnemühle e Canson, provas de cor e obras emolduradas pelo próprio autor.",
     og: "o-olho-da-duna",
     corpo: `
@@ -536,7 +548,7 @@ function paginaImpressao() {
     <div class="acoes">${btnWa(MSG.institucional, "Falar com Alê Carnieri", "btn btn--cheio")}<a class="link-seta" href="#t-parede">Ver obras emolduradas</a></div>
   </header>
 </div>
-<figure class="casa-larga">${imagem(casa.sala.img, { alt: casa.sala.alt, sizes: "(min-width: 1440px) 1360px, 100vw", carregar: "eager", prioridade: "high" })}<figcaption class="conteudo">${esc(casa.sala.legenda)}</figcaption></figure>
+<figure class="casa-larga" data-paralaxe="0.07">${imagem(casa.sala.img, { alt: casa.sala.alt, sizes: "(min-width: 1440px) 1360px, 100vw", carregar: "eager", prioridade: "high" })}<figcaption class="conteudo">${esc(casa.sala.legenda)}</figcaption></figure>
 <section class="conteudo bloco--curto" aria-labelledby="t-bureau">
   <div class="duas"><div><p class="rotulo">O bureau</p><h2 id="t-bureau">Duas impressoras, um só critério</h2></div>
   <p class="lead">Toda obra é impressa aqui, com tintas pigmentadas Canon LUCIA PRO II e papéis de algodão e de conservação. Nada do que define a obra é terceirizado.</p></div>
@@ -554,7 +566,13 @@ function paginaImpressao() {
   <p class="rotulo">Na parede</p>
   <h2 id="t-parede" style="max-width:22ch;margin-bottom:2.5rem">O resultado: obras impressas e emolduradas</h2>
   <div class="galeria-parede">${casa.parede.filter((p) => p.img !== "parede-canto").map((p, k) => fotoParede(p, { cls: `gp-${k + 1}`, sizes: k === 0 ? "(min-width: 900px) 66vw, 92vw" : "(min-width: 900px) 33vw, 92vw" })).join("")}</div>
-  <div class="acoes">${btnWa(MSG.institucional, "Consultar disponibilidade", "btn btn--cheio")}<a class="btn" href="${L("colecionadores-e-projetos/")}">Solicitar orientação para um projeto</a></div>
+  <div class="acoes">${btnWa(MSG.institucional, "Consultar disponibilidade", "btn btn--cheio")}<a class="btn" href="${L("arte-para-projetos/")}">Solicitar orientação para um projeto</a><a class="link-seta" href="${L("simulador/")}">Simular na sua parede</a></div>
+</section>
+<section class="chamada conteudo bloco--curto" aria-labelledby="t-art">
+  <p class="rotulo">Para fotógrafos e artistas</p>
+  <h2 id="t-art">As mesmas impressoras, para o seu trabalho</h2>
+  <p class="lead">Fotógrafos, ilustradores e artistas imprimem na Casa Carnieri, em papel de algodão, com prova de cor e atendimento direto com Alê Carnieri.</p>
+  <div class="acoes"><a class="btn btn--cheio" href="${L("impressao-fine-art-curitiba/")}">Imprimir meu trabalho</a></div>
 </section>
 <section class="conteudo bloco--curto" aria-labelledby="t-det">
   <p class="rotulo">Do arquivo ao papel</p>
@@ -672,6 +690,9 @@ function paginaContato() {
         <fieldset class="campo"><legend>Você é</legend><div class="opcoes">
           <label><input type="radio" name="perfil" value="colecionador" checked> Colecionador(a)</label>
           <label><input type="radio" name="perfil" value="arquitetura"> Arquitetura ou interiores</label>
+          <label><input type="radio" name="perfil" value="hotelaria"> Hotel, pousada ou restaurante</label>
+          <label><input type="radio" name="perfil" value="construtora"> Construtora ou incorporadora</label>
+          <label><input type="radio" name="perfil" value="impressao"> Artista: quero imprimir meu trabalho</label>
           <label><input type="radio" name="perfil" value="projeto"> Projeto corporativo ou especial</label>
           <label><input type="radio" name="perfil" value="outro"> Outro</label>
         </div></fieldset>
@@ -726,13 +747,19 @@ escrever("colecionadores-e-projetos/index.html", paginaProjetos());
 escrever("como-adquirir/index.html", paginaAquisicao());
 escrever("contato/index.html", paginaContato());
 escrever("privacidade/index.html", paginaPrivacidade());
+const novas = criarPaginas({ RAIZ, pagina, imagem, L, A, abs, wa, btnWa, mailto, EXT, casa, obras, porSlug, manifesto, rotaObra, formatoCurto, pessoa, linkPdf, setRota: (r) => { ROTA_ATUAL = r; } });
+escrever("arte-para-projetos/index.html", novas.projetos());
+escrever("impressao-fine-art-curitiba/index.html", novas.artistas());
+escrever("simulador/index.html", novas.simulador());
+escrever("guias/index.html", novas.guiasIndice());
+novas.guias.forEach((g) => escrever(`guias/${g.slug}/index.html`, novas.guia(g)));
 if (!LOCAL) {
   // a 404 é servida em qualquer profundidade: usa caminhos absolutos a partir da raiz
   escrever("404.html", pagina404().replace(/(href|src|srcset)="(?!https?:|mailto:|\/|#)([^"]+)"/g, (m, a, v) => `${a}="/${v}"`));
 }
 
 // ativos
-for (const f of ["site.css", "site.js"]) copiar(path.join(RAIZ, "src/assets", f), path.join(SAIDA, "assets", f));
+for (const f of ["site.css", "site.js", "simulador.js"]) copiar(path.join(RAIZ, "src/assets", f), path.join(SAIDA, "assets", f));
 const FONTES = {
   "newsreader-300": "@fontsource/newsreader/files/newsreader-latin-300-normal.woff2",
   "newsreader-400": "@fontsource/newsreader/files/newsreader-latin-400-normal.woff2",
@@ -750,7 +777,7 @@ if (TEM_PDF) copiar(PDF_ARQ, path.join(SAIDA, "catalogo", path.basename(PDF_ARQ)
 else if (site.mostrarCatalogo) console.warn("AVISO: catálogo PDF ausente em catalogo/; o botão de download foi omitido.");
 
 if (!LOCAL) {
-  const rotas = ["", "obras/", ...obras.map(rotaObra), "artista/", "impressao-fine-art/", "colecionadores-e-projetos/", "como-adquirir/", "contato/", "privacidade/"];
+  const rotas = ["", "obras/", ...obras.map(rotaObra), "arte-para-projetos/", "impressao-fine-art-curitiba/", "simulador/", "impressao-fine-art/", "artista/", "colecionadores-e-projetos/", "como-adquirir/", "contato/", "guias/", ...novas.guias.map((g) => `guias/${g.slug}/`), "privacidade/"];
   const hoje = new Date().toISOString().slice(0, 10);
   escrever("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${rotas.map((r) => { const o = obras.find((x) => rotaObra(x) === r); return `  <url><loc>${abs(r)}</loc><lastmod>${hoje}</lastmod>${o ? `<image:image><image:loc>${abs(`og/${o.slug}.jpg`)}</image:loc></image:image>` : ""}</url>`; }).join("\n")}\n</urlset>\n`);
   escrever("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${abs("sitemap.xml")}\n`);
