@@ -37,6 +37,15 @@ netlify deploy --prod --dir=dist
 
 Um deploy manual é sobrescrito pelo próximo push em `main`.
 
+## Domínio próprio
+
+O endereço público do site é lido em cada build, nesta ordem:
+1. variável `URL_PUBLICA`, se existir;
+2. domínio principal configurado na Netlify (variável `URL`, só em produção);
+3. `siteUrl` em `data/site.json`.
+
+Para usar um domínio próprio: em **Domain management**, adicione o domínio; crie no DNS um **CNAME** do subdomínio para `alecarnieri-fineart.netlify.app` (no Cloudflare, com proxy desligado); espere o certificado HTTPS; marque o domínio como **primary domain** e faça **Trigger deploy**. O canonical, o sitemap e o Open Graph passam a usar o domínio novo, e o endereço `netlify.app` redireciona para ele. Para o catálogo PDF, gere de novo com `URL_PUBLICA=https://<domínio> npm run catalogo` ou atualize `siteUrl`.
+
 ## Variáveis de ambiente
 
 Nenhuma é obrigatória. Opcional:

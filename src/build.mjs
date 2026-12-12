@@ -22,7 +22,9 @@ const manifesto = lerJson("imagens/manifesto.json");
 const casa = lerJson("data/casa.json");
 const paredeDe = (slug) => casa.parede.filter((p) => p.obras.includes(slug));
 const txt = (n) => fs.readFileSync(path.join(CONT, n), "utf8");
-const BASE = (process.env.URL_PUBLICA || site.siteUrl).replace(/\/$/, "");
+// Endereço público: URL_PUBLICA manual > domínio principal configurado na Netlify (variável URL, só em produção) > data/site.json.
+// Assim, quando um domínio próprio vira o principal na Netlify, canonical, sitemap, Open Graph e links de WhatsApp acompanham no próximo deploy.
+const BASE = (process.env.URL_PUBLICA || (process.env.CONTEXT === "production" && process.env.URL) || site.siteUrl).replace(/\/$/, "");
 const ANO = new Date().getFullYear();
 const nucleo = Object.fromEntries(site.nucleos.map((n) => [n.id, n]));
 const porSlug = Object.fromEntries(obras.map((o) => [o.slug, o]));

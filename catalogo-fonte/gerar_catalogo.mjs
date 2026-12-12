@@ -25,7 +25,7 @@ const ALTA = process.env.CATALOGO_IMAGENS_ALTA;
 if (VERSAO === "alta" && !ALTA) { console.error("Defina CATALOGO_IMAGENS_ALTA com a pasta das imagens em alta resolução."); process.exit(1); }
 const nucleo = Object.fromEntries(site.nucleos.map((n) => [n.id, n]));
 const ANO = new Date().getFullYear();
-const URL_SITE = site.siteUrl.replace(/\/$/, "");
+const URL_SITE = (process.env.URL_PUBLICA || site.siteUrl).replace(/\/$/, "");
 const EXTENSO = ["zero", "uma", "duas", "três", "quatro", "cinco", "seis", "sete", "oito", "nove", "dez", "onze", "doze", "treze", "catorze", "quinze", "dezesseis", "dezessete", "dezoito", "dezenove", "vinte"];
 const Cap = (s) => s[0].toUpperCase() + s.slice(1);
 
