@@ -18,6 +18,8 @@ const site = lerJson("data/site.json");
 const C = lerJson("data/contato.json");
 const obras = lerJson("data/obras.json").sort((a, b) => a.ordem - b.ordem);
 const manifesto = lerJson("imagens/manifesto.json");
+const casa = lerJson("data/casa.json");
+const paredeDe = (slug) => casa.parede.filter((p) => p.obras.includes(slug));
 const txt = (n) => fs.readFileSync(path.join(CONT, n), "utf8");
 const BASE = (process.env.URL_PUBLICA || site.siteUrl).replace(/\/$/, "");
 const ANO = new Date().getFullYear();
@@ -216,11 +218,16 @@ function fichaTecnica(o) {
   </section>`).join("") + `<p class="nota">Edição, formatos e disponibilidade confirmados individualmente. Valores sob consulta.</p>`;
 }
 
+function fotoParede(p, { sizes = "(min-width: 900px) 46vw, 92vw", cls = "" } = {}) {
+  const links = p.obras.map((s) => porSlug[s]).filter(Boolean);
+  return `<figure class="parede-foto${cls ? " " + cls : ""} revela">${imagem(p.img, { alt: p.alt, sizes })}<figcaption>${inline(p.legenda)}${links.length ? ` <span class="parede-links">${links.map((o) => `<a href="${L(rotaObra(o))}">Ver ${esc(o.titulo)}</a>`).join(" · ")}</span>` : ""}</figcaption></figure>`;
+}
+
 // ---------- páginas ----------
 function home() {
   ROTA_ATUAL = "";
   const protag = obras.filter((o) => o.papel === "protagonista");
-  const casa = txt("casa_carnieri.md").split("\n\n").slice(2, 4).join("\n\n");
+  const casaTxt = txt("casa_carnieri.md").split("\n\n").slice(2, 4).join("\n\n");
   zerarPos();
   const abertura = obras.find((o) => o.papel === "abertura"), fim = obras.find((o) => o.papel === "encerramento");
   return pagina({
@@ -279,15 +286,24 @@ function home() {
 <section class="conteudo bloco" aria-labelledby="t-casa">
   <div class="duas duas--inv">
     <figure class="revela">
-      ${imagem("processo-prova-olho-da-duna", { alt: "Alê Carnieri, sorrindo, segura uma prova sem moldura de O Olho da Duna em grande formato, no ateliê da Casa Carnieri.", sizes: "(min-width: 900px) 55vw, 92vw" })}
-      <figcaption>Prova em grande formato de <em>O Olho da Duna</em>, na Casa Carnieri.</figcaption>
+      ${imagem("parede-dono", { alt: casa.parede[0].alt, sizes: "(min-width: 900px) 55vw, 92vw" })}
+      <figcaption><em>O Dono do Silêncio</em> em grande formato, impresso e emoldurado na Casa Carnieri.</figcaption>
     </figure>
     <div class="prosa">
       <p class="rotulo">Casa Carnieri</p>
       <h2 id="t-casa">Onde a fotografia ganha corpo</h2>
-      <div style="margin-top:1.6rem">${md(casa)}</div>
-      <div class="acoes"><a class="link-seta" href="${L("impressao-fine-art/")}">Sobre a impressão Fine Art</a></div>
+      <div style="margin-top:1.6rem">${md(casaTxt)}</div>
+      <div class="acoes"><a class="btn" href="${L("impressao-fine-art/")}">Conhecer a Casa e as impressoras</a></div>
     </div>
+  </div>
+</section>
+
+<section class="conteudo bloco--curto" aria-labelledby="t-atelie">
+  <div class="atelie-cab"><p class="rotulo">Do ateliê à parede</p><h2 id="t-atelie">Impressas e emolduradas pelo autor</h2></div>
+  <div class="atelie">
+    ${fotoParede(casa.parede.find((p) => p.img === "parede-guerreiros-taca"), { sizes: "(min-width: 900px) 40vw, 92vw", cls: "atelie__a" })}
+    <figure class="parede-foto atelie__b revela">${imagem(casa.impressoras[0].img, { alt: casa.impressoras[0].alt, sizes: "(min-width: 900px) 28vw, 92vw" })}<figcaption>${esc(casa.impressoras[0].nome)}, na Casa Carnieri.</figcaption></figure>
+    ${fotoParede(casa.parede.find((p) => p.img === "parede-dunas"), { sizes: "(min-width: 900px) 24vw, 92vw", cls: "atelie__c" })}
   </div>
 </section>
 
@@ -420,6 +436,12 @@ function paginaObra(o, i) {
     </div>
   </section>` : ""}
 
+  ${paredeDe(o.slug).length ? `<section class="bloco--curto na-parede" aria-labelledby="t-par">
+    <p class="rotulo" id="t-par">Na parede</p>
+    <div class="na-parede__grade">${paredeDe(o.slug).map((p) => fotoParede({ ...p, obras: p.obras.filter((s) => s !== o.slug) }, { sizes: "(min-width: 900px) 60vw, 92vw" })).join("")}</div>
+    <p class="nota-parede">Fotografia da obra impressa e emoldurada, na Casa Carnieri. Papel, moldura e montagem são definidos com o autor em cada consulta.</p>
+  </section>` : ""}
+
   ${det ? `<section class="bloco--curto detalhe" aria-labelledby="t-det">
     <p class="rotulo" id="t-det">Detalhe</p>
     <figure>${imagem(`${o.slug}-detalhe`, { alt: `Detalhe ampliado de ${o.titulo}.`, sizes: "(min-width: 1360px) 1200px, 92vw" })}
@@ -502,21 +524,38 @@ function paginaImpressao() {
   const pele = porSlug["pele-da-terra"];
   return pagina({
     rota: "impressao-fine-art/",
-    titulo: "Impressão Fine Art",
-    descricao: "Como as fotografias de Alê Carnieri são impressas na Casa Carnieri: tintas pigmentadas Canon LUCIA PRO II, papéis Hahnemühle e Canson, provas de cor e acabamento de conservação.",
+    titulo: "Impressão Fine Art na Casa Carnieri",
+    descricao: "A Casa Carnieri, em Curitiba: impressoras Canon imagePROGRAF PRO-4600 e PRO-1100, tintas pigmentadas, papéis Hahnemühle e Canson, provas de cor e obras emolduradas pelo próprio autor.",
     og: "o-olho-da-duna",
     corpo: `
 <div class="conteudo">
   <header class="pagina-cab">
-    <p class="rotulo">Casa Carnieri</p>
+    <p class="rotulo">Casa Carnieri · Curitiba</p>
     <h1>Impressão Fine Art</h1>
-    <p class="lead">A impressão é a última etapa de autoria da obra. Na Casa Carnieri, quem a faz é o próprio fotógrafo.</p>
+    <p class="lead">A impressão é a última etapa de autoria da obra. Na Casa Carnieri, quem a faz é o próprio fotógrafo, do arquivo à moldura.</p>
+    <div class="acoes">${btnWa(MSG.institucional, "Falar com Alê Carnieri", "btn btn--cheio")}<a class="link-seta" href="#t-parede">Ver obras emolduradas</a></div>
   </header>
+</div>
+<figure class="casa-larga">${imagem(casa.sala.img, { alt: casa.sala.alt, sizes: "(min-width: 1440px) 1360px, 100vw", carregar: "eager", prioridade: "high" })}<figcaption class="conteudo">${esc(casa.sala.legenda)}</figcaption></figure>
+<section class="conteudo bloco--curto" aria-labelledby="t-bureau">
+  <div class="duas"><div><p class="rotulo">O bureau</p><h2 id="t-bureau">Duas impressoras, um só critério</h2></div>
+  <p class="lead">Toda obra é impressa aqui, com tintas pigmentadas Canon LUCIA PRO II e papéis de algodão e de conservação. Nada do que define a obra é terceirizado.</p></div>
+  <div class="bureau">
+    ${casa.impressoras.map((m) => `<figure class="revela">${imagem(m.img, { alt: m.alt, sizes: "(min-width: 900px) 44vw, 92vw" })}<figcaption><strong>${esc(m.nome)}</strong>${esc(m.texto)}</figcaption></figure>`).join("")}
+  </div>
+</section>
+<div class="conteudo">
   <div class="duas bloco--curto" style="padding-top:0">
     <figure>${imagem("processo-prova-olho-da-duna", { alt: "Alê Carnieri, sorrindo, segura uma prova sem moldura de O Olho da Duna em grande formato, no ateliê da Casa Carnieri.", sizes: "(min-width: 900px) 40vw, 92vw", carregar: "eager" })}<figcaption>Prova em grande formato de <em>O Olho da Duna</em>, na Casa Carnieri.</figcaption></figure>
     <div class="prosa">${sec.slice(0, 3).map(bloco).join("\n")}</div>
   </div>
 </div>
+<section class="conteudo bloco--curto" aria-labelledby="t-parede">
+  <p class="rotulo">Na parede</p>
+  <h2 id="t-parede" style="max-width:22ch;margin-bottom:2.5rem">O resultado: obras impressas e emolduradas</h2>
+  <div class="galeria-parede">${casa.parede.filter((p) => p.img !== "parede-canto").map((p, k) => fotoParede(p, { cls: `gp-${k + 1}`, sizes: k === 0 ? "(min-width: 900px) 66vw, 92vw" : "(min-width: 900px) 33vw, 92vw" })).join("")}</div>
+  <div class="acoes">${btnWa(MSG.institucional, "Consultar disponibilidade", "btn btn--cheio")}<a class="btn" href="${L("colecionadores-e-projetos/")}">Solicitar orientação para um projeto</a></div>
+</section>
 <section class="conteudo bloco--curto" aria-labelledby="t-det">
   <p class="rotulo">Do arquivo ao papel</p>
   <h2 id="t-det" style="max-width:20ch;margin-bottom:2.5rem">O que a tela esconde, o papel mostra</h2>
@@ -563,6 +602,13 @@ function paginaProjetos() {
     <div class="prosa">${md(arq.split("\n").slice(3).join("\n"))}<div class="acoes">${btnWa(MSG.projeto, "Conversar sobre um projeto", "btn btn--cheio")}<a class="btn" href="${mailto("Orientação para um projeto", MSG.projeto + "\n\n")}">Solicitar orientação por e-mail</a></div></div>
   </div>
 </div>
+<section class="conteudo bloco--curto" aria-labelledby="t-amb">
+  <p class="rotulo" id="t-amb">Escala no ambiente</p>
+  <div class="duas duas--inv">
+    ${fotoParede(casa.parede.find((p) => p.img === "parede-dono-2"), { sizes: "(min-width: 900px) 55vw, 92vw" })}
+    ${fotoParede(casa.parede.find((p) => p.img === "parede-canto"), { sizes: "(min-width: 900px) 35vw, 92vw" })}
+  </div>
+</section>
 <section class="conteudo bloco--curto" aria-labelledby="t-gf">
   <p class="rotulo" id="t-gf">Obras em grande formato</p>
   <div class="sequencia">${grandes.map((o, k) => peca(o, { forcarEscala: k % 3 === 0 ? "grande" : "a3" })).join("\n")}</div>

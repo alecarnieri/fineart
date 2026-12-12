@@ -18,6 +18,7 @@ const site = ler("data/site.json");
 const C = ler("data/contato.json");
 const obras = ler("data/obras.json").sort((a, b) => a.ordem - b.ordem);
 const manifesto = ler("imagens/manifesto.json");
+const casa = ler("data/casa.json");
 const txt = (n) => fs.readFileSync(path.join(RAIZ, "conteudo", n), "utf8");
 const VERSAO = process.argv.includes("--alta") ? "alta" : "digital";
 const ALTA = process.env.CATALOGO_IMAGENS_ALTA;
@@ -36,7 +37,12 @@ const waGeral = wa("Olá, Alê. Conheci seu trabalho Fine Art pelo catálogo da 
 const mailObra = (o) => `mailto:${C.email}?subject=${encodeURIComponent(`Consulta sobre a obra ${o.titulo}`)}&body=${encodeURIComponent(`Olá, Alê.\n\nConheci a obra ${o.titulo} pelo catálogo da Casa Carnieri e gostaria de consultar disponibilidade, formatos, acabamentos e valores.\n\n${urlObra(o)}\n\nObrigado.`)}`;
 
 const maiorW = (k) => manifesto[k].web[manifesto[k].web.length - 1];
-const src = (k) => (VERSAO === "alta" && fs.existsSync(path.join(ALTA, `${k}.jpg`)) ? "file://" + path.join(ALTA, `${k}.jpg`) : `../imagens/web/${k}-${maiorW(k)[0]}.jpg`);
+// no digital: obras até 1600 px (≈230 ppi na largura útil do A4) e fotos do ateliê até 1200 px, para o PDF circular por WhatsApp;
+// os detalhes ("-detalhe") mantêm a resolução máxima, porque mostram o arquivo em tamanho real
+const ambiente = (k) => /^(casa|parede)-/.test(k);
+const limite = (k) => (ambiente(k) ? 1200 : /-detalhe$/.test(k) ? Infinity : 1600);
+const webW = (k) => (VERSAO === "digital" ? ([...manifesto[k].web].reverse().find(([w]) => w <= limite(k)) || manifesto[k].web[0])[0] : maiorW(k)[0]);
+const src = (k) => (VERSAO === "alta" && fs.existsSync(path.join(ALTA, `${k}.jpg`)) ? "file://" + path.join(ALTA, `${k}.jpg`) : `../imagens/web/${k}-${webW(k)}.jpg`);
 const ratio = (k) => { const [w, h] = maiorW(k); return w / h; };
 /** encaixa a imagem numa caixa (mm) sem cortar; limita também pela resolução real do arquivo (mín. 200 ppi) */
 const caixa = (k, bw, bh) => {
@@ -127,6 +133,32 @@ const pd = caixa("processo-prova-olho-da-duna", 70, 105);
 pg(`<div class="m"><p class="rot">Casa Carnieri</p><h2 class="grande-t">Impressão Fine Art</h2></div>` + img("processo-prova-olho-da-duna", "Alê Carnieri segura uma prova em grande formato de O Olho da Duna.", 18, 52, pd.w, pd.h) +
   `<div class="m" style="top:52mm;left:${(18 + pd.w + 9).toFixed(1)}mm"><div class="txt corpo">${imp.slice(0, 3).map(bloco).join("")}</div></div>`);
 pg(`<div class="m"><p class="rot">O processo da Casa Carnieri</p><div class="txt corpo colunas">${imp.slice(3).map(bloco).join("")}<h2>Casa Carnieri</h2>${md(txt("casa_carnieri.md"))}</div></div>`);
+
+// a Casa Carnieri: sala e impressoras
+const legC = (s) => inline(s);
+{
+  const sala = caixa(casa.sala.img, W, 120);
+  const [i1, i2] = casa.impressoras;
+  const bw = (W - 8) / 2, b1 = caixa(i1.img, bw, 92), b2 = caixa(i2.img, bw, 92);
+  const yb = 20 + sala.h + 22;
+  pg(`<div class="m"><p class="rot">A Casa Carnieri · Curitiba</p></div>` + img(casa.sala.img, casa.sala.alt, 18, 28, sala.w, sala.h) +
+    `<div class="m" style="top:${(28 + sala.h + 4).toFixed(1)}mm"><p class="leg">${esc(casa.sala.legenda)}</p></div>` +
+    img(i1.img, i1.alt, 18, yb, b1.w, b1.h) + img(i2.img, i2.alt, 18 + bw + 8, yb, b2.w, b2.h) +
+    `<div class="m" style="top:${(yb + Math.max(b1.h, b2.h) + 4).toFixed(1)}mm"><div class="dois"><p class="leg"><strong>${esc(i1.nome)}</strong>${esc(i1.texto)}</p><p class="leg"><strong>${esc(i2.nome)}</strong>${esc(i2.texto)}</p></div></div>`);
+}
+// na parede: obras impressas e emolduradas
+{
+  const p0 = casa.parede.find((p) => p.img === "parede-dono");
+  const pA = casa.parede.find((p) => p.img === "parede-guerreiros-taca");
+  const pB = casa.parede.find((p) => p.img === "parede-dunas");
+  const g = caixa(p0.img, W, 112);
+  const y2 = 40 + g.h + 16;
+  const a = caixa(pA.img, 108, 98), b = caixa(pB.img, W - 108 - 8, 98);
+  pg(`<div class="m"><p class="rot">Na parede</p><h2 class="grande-t" style="font-size:22pt">O resultado: obras impressas e emolduradas</h2></div>` +
+    img(p0.img, p0.alt, 18, 40, g.w, g.h) + `<div class="m" style="top:${(40 + g.h + 3).toFixed(1)}mm"><p class="leg">${legC(p0.legenda)}</p></div>` +
+    img(pA.img, pA.alt, 18, y2, a.w, a.h) + img(pB.img, pB.alt, 18 + 108 + 8, y2, b.w, b.h) +
+    `<div class="m" style="top:${(y2 + Math.max(a.h, b.h) + 3).toFixed(1)}mm"><div class="dois"><p class="leg">${legC(pA.legenda)}</p><p class="leg">${legC(pB.legenda)}</p></div></div>`);
+}
 
 // colecionadores e projetos
 pg(`<div class="m"><p class="rot">Colecionadores e projetos</p><h2 class="grande-t">A obra certa, na escala certa</h2>

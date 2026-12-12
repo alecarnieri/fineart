@@ -1,0 +1,86 @@
+{
+  "sala": {
+    "img": "casa-sala",
+    "alt": "Sala da Casa Carnieri, em Curitiba: à esquerda, a parede com obras em preto e branco emolduradas, a impressora Canon imagePROGRAF PRO-4600 e a mesa de conferência de provas; ao fundo, a mesa de reunião junto à janela; à direita, o sofá sob O Dono do Silêncio em grande formato.",
+    "legenda": "A Casa Carnieri, em Curitiba. Impressão, conferência de provas e as obras na parede, no mesmo lugar."
+  },
+  "impressoras": [
+    {
+      "img": "casa-pro4600",
+      "alt": "Impressora Canon imagePROGRAF PRO-4600 diante de uma parede com quatro obras em preto e branco emolduradas: A Cidade Suspensa, Guerreiros da Água, A Taça e O Céu do Café.",
+      "nome": "Canon imagePROGRAF PRO-4600",
+      "texto": "Impressora de grande formato, em rolo de até 44 polegadas (111,8 cm de largura). É nela que nascem as obras de 70 × 100 cm e de 100 × 150 cm."
+    },
+    {
+      "img": "casa-pro1100",
+      "alt": "Impressora Canon imagePROGRAF PRO-1100 sobre a bancada, com provas impressas ao lado e obras emolduradas na parede ao fundo.",
+      "nome": "Canon imagePROGRAF PRO-1100",
+      "texto": "Impressora de mesa para folhas de até 17 polegadas de largura. Imprime as obras em A2, A3+ e A4 e as provas de cor de todo o acervo."
+    }
+  ],
+  "parede": [
+    {
+      "img": "parede-dono",
+      "obras": [
+        "o-dono-do-silencio"
+      ],
+      "alt": "O Dono do Silêncio em grande formato, com moldura branca, sobre um sofá cinza; à esquerda, três obras menores emolduradas em preto e duas obras apoiadas sobre um aparador.",
+      "legenda": "*O Dono do Silêncio* em grande formato, com moldura branca, sobre o sofá da Casa Carnieri."
+    },
+    {
+      "img": "parede-dunas",
+      "obras": [
+        "o-olho-da-duna",
+        "o-vento-tem-rosto",
+        "a-linha-de-piriquara"
+      ],
+      "alt": "Três obras emolduradas em preto com passe-partout branco, uma acima da outra, no canto de uma sala com persianas: O Olho da Duna, O Vento Tem Rosto e A Linha de Piriquara.",
+      "legenda": "*O Olho da Duna*, *O Vento Tem Rosto* e *A Linha de Piriquara*, em três formatos, compostas em um canto."
+    },
+    {
+      "img": "parede-guerreiros-taca",
+      "obras": [
+        "a-taca",
+        "guerreiros-da-agua"
+      ],
+      "alt": "Guerreiros da Água e A Taça emoldurados em preto com passe-partout, lado a lado em uma parede branca, sob luz de spot.",
+      "legenda": "*Guerreiros da Água* e *A Taça*, lado a lado, com passe-partout e moldura preta."
+    },
+    {
+      "img": "parede-cidade",
+      "obras": [
+        "a-cidade-suspensa"
+      ],
+      "alt": "A Cidade Suspensa em grande formato, aplicada sem passe-partout em moldura preta, vista em ângulo na parede.",
+      "legenda": "*A Cidade Suspensa* em 70 × 100 cm, sem passe-partout: a imagem ocupa a moldura inteira."
+    },
+    {
+      "img": "parede-guerreiros",
+      "obras": [
+        "guerreiros-da-agua"
+      ],
+      "alt": "Guerreiros da Água emoldurado, visto de perto e em ângulo, mostrando o passe-partout, a moldura preta e a profundidade dos pretos no papel.",
+      "legenda": "*Guerreiros da Água* de perto: o preto do pigmento e o branco do papel."
+    },
+    {
+      "img": "parede-oficio",
+      "obras": [
+        "oficio"
+      ],
+      "alt": "Duas obras emolduradas em preto apoiadas sobre um aparador de madeira: Ofício, a abelha no manjericão, e um retrato em preto e branco de um pescador de boné.",
+      "legenda": "*Ofício* e um retrato de pescador em preto e branco, apoiados no aparador."
+    },
+    {
+      "img": "parede-dono-2",
+      "obras": [],
+      "alt": "Vista da parede da sala com O Dono do Silêncio em moldura branca e a composição de três obras ao lado, sob a luz linear do teto.",
+      "legenda": "Escala: a obra grande organiza a parede; as menores fazem a transição para o canto."
+    },
+    {
+      "img": "parede-canto",
+      "obras": [],
+      "alt": "Canto da sala com três obras emolduradas na parede branca e duas obras apoiadas sobre o aparador de madeira, junto a uma cadeira de couro.",
+      "legenda": "Obras na parede e obras apoiadas: duas maneiras de viver com fotografia."
+    }
+  ]
+}
